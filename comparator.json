@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PlanarCycleGramRLCT.lemma_gaussian_kl_identity",
+    "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+    "PlanarCycleGramRLCT.theorem_angular_bounds_odd",
+    "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+    "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+    "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+    "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+    "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+    "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+    "PlanarCycleGramRLCT.theorem_rlct_supremum",
+    "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

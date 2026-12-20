@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Cycle Parity and Pole Multiplicity in Planar Gram Regression"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization of a cycle-parity dichotomy for planar Gram regression: for n >= 3, u is uniform on the n-fold closed unit disk, K(u) = (1/(2n)) sum_i (u_i . u_{i+1})^2 cyclically, and (lambda_n, m_n) is ((n-1)/2, 1) for even n and (n/2, n) for odd n. Main theorems prove, for every n >= 3: Z_n(t) / (t^{-lambda_n} (log t)^{m_n - 1}) -> C > 0 as t -> infinity for Z_n(t) = E[exp(-t K)]; for every real a >= 0, the integral of K^{-a} is finite if and only if a < lambda_n; and the zeta function of K continues to Re s < lambda_n + rho for some rho > 0 with a pole of exact order m_n at lambda_n. All 11 of 11 compared theorems (3 main, 8 supporting) are proved unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). No resolution-of-singularities RLCT definition is formalized. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.ST", "stat.ML", "math.CA"]
+  msc2020: ["62F15", "41A60", "30B40", "14B05"]
+
+sources:
+  - title: "Cycle Parity and Pole Multiplicity in Planar Gram Regression"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity"
+    type: paper
+    location: "https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding covering the Laplace asymptotics, the integrability threshold of K^{-a}, and the pole of exact order m_n of the continued zeta function (Theorems 2-4 in the preprint; historical Main Theorems 1-3 in the original proof notes), with supporting results Lemma 5 and Propositions 6-12 (11 of 11 compared claims, zero external Lean barriers). Intermediate library lemmas corresponding to displays (5) and (7)-(9) of the historical proof notes are not separate comparator claims; the Section 7 shell-geometry analysis and finite checks for 3 <= n <= 8 are excluded. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Sharp FRS and singularity thresholds for off-diagonal Gram maps"
+    authors:
+      - "Ying Xie"
+    id: "arxiv:2610.02585"
+    type: paper
+    location: "https://arxiv.org/abs/2610.02585"
+    relationship: background
+    note: "arXiv:2610.02585v1 (2026). Abstract and Section 1 read directly from arXiv PDF (Theorem 1.2 gives complex lct of complete off-diagonal Gram map for all M >= 1, h >= 2; Theorems 1.1 and 1.3 give FRS and complete-intersection fibers uniform over graphs for M > F(h)); later sections unread, not invoked as an external axiom."
+  - title: "On the ideal of orthogonal representations of a graph in R^2"
+    authors:
+      - "Jürgen Herzog"
+      - "Antonio Macchia"
+      - "Sara Saeedi Madani"
+      - "Volkmar Welker"
+    id: "arxiv:1411.3674"
+    type: paper
+    location: "https://arxiv.org/abs/1411.3674"
+    relationship: background
+    note: "arXiv:1411.3674v1 (2014). Abstract and Section 1 read directly from arXiv PDF (Theorems 1.1 and 1.4 on radicality and irreducible components of planar orthogonal representations); later sections unread, not invoked as an external axiom."
+  - title: "Lovasz--Saks--Schrijver Ideals and the Irreducible Components of the Variety of Orthogonal Representations of a Graph"
+    authors:
+      - "Emiliano Liwski"
+    id: "arxiv:2512.22954"
+    type: paper
+    location: "https://arxiv.org/abs/2512.22954"
+    relationship: background
+    note: "arXiv:2512.22954v1 (2025). Abstract and Section 1 read directly from arXiv PDF (Theorems A-C on irreducible components and primary decomposition of L_G(d) for forests, d >= 3); later sections unread, not invoked as an external axiom."
+  - title: "Lovasz-Saks-Schrijver ideals and coordinate sections of determinantal varieties"
+    authors:
+      - "Aldo Conca"
+      - "Volkmar Welker"
+    id: "arxiv:1801.07916"
+    type: paper
+    location: "https://arxiv.org/abs/1801.07916"
+    relationship: background
+    note: "arXiv:1801.07916v2 (2018). Abstract and Section 1 read directly from arXiv PDF (Theorems 1.3-1.5 on LSS ideals, determinantal sections, and Theorem 1.4(2) complete-intersection criterion for L_G(2)); later sections unread, not invoked as an external axiom."
+  - title: "Ideal-Theoretic Strategies for Asymptotic Approximation of Marginal Likelihood Integrals"
+    authors:
+      - "Shaowei Lin"
+    id: "arxiv:1003.5338"
+    type: paper
+    location: "https://arxiv.org/abs/1003.5338"
+    relationship: background
+    note: "arXiv:1003.5338v3 (2017; v1 2010). Abstract, Section 1, and Theorem 2.10 read directly from arXiv PDF (Theorems 1.1-1.3 and Theorem 2.10 on Watanabe's marginal likelihood and Laplace integral asymptotics and ideal-theoretic RLCT methods); remaining sections unread, not invoked as an external axiom."
+  - title: "Hypersurfaces and their singularities in partial correlation testing"
+    authors:
+      - "Shaowei Lin"
+      - "Caroline Uhler"
+      - "Bernd Sturmfels"
+      - "Peter Bühlmann"
+    id: "arxiv:1209.0285"
+    type: paper
+    location: "https://arxiv.org/abs/1209.0285"
+    relationship: background
+    note: "arXiv:1209.0285v2 (2013; v1 2012). Abstract and Section 1 read directly from arXiv PDF (RLCTs and tube volumes around partial-correlation hypersurfaces in directed Gaussian graphical models); later sections unread, not invoked as an external axiom."
+  - title: "Stochastic complexities of reduced rank regression in Bayesian estimation"
+    authors:
+      - "Miki Aoyagi"
+      - "Sumio Watanabe"
+    id: "doi:10.1016/j.neunet.2005.03.014"
+    type: paper
+    location: "https://doi.org/10.1016/j.neunet.2005.03.014"
+    relationship: background
+    note: "Neural Networks 18(7):924-933 (2005). Crossref metadata verified; paywalled body unread (reduced-rank regression RLCT formula cross-checked via Treisman 2026 Theorem A, matching n = 4 via 8K = ||BA||_F^2); not invoked as an external axiom."
+  - title: "Arcs, varieties of complexes, and the learning coefficient of reduced-rank regression"
+    authors:
+      - "Zachary Treisman"
+    id: "arxiv:2612.21638"
+    type: paper
+    location: "https://arxiv.org/abs/2612.21638"
+    relationship: background
+    note: "arXiv:2612.21638v1 (2026). Abstract, Section 1, and Theorem A read directly from arXiv PDF (arc-counting and singular-value proof of reduced-rank regression RLCT and multiplicity, recovering (3/2, 1) at M=N=H=2, r=0 for n = 4); later sections unread, not invoked as an external axiom."
+  - title: "Invariants of binomial edge ideals via linear programs"
+    authors:
+      - "Adam LaClair"
+    id: "arxiv:2304.13299"
+    type: paper
+    location: "https://arxiv.org/abs/2304.13299"
+    relationship: background
+    note: "arXiv:2304.13299v2 (2023). Abstract, Section 1, Corollary 3.14, and Proposition 6.1 read directly from arXiv PDF (binomial edge ideal F-threshold and lct upper bound via path-packing LP, matching even cycles after pi/2 bipartition rotation); later proof sections unread, not invoked as an external axiom."
+  - title: "Singular learning theory for factor analysis"
+    authors:
+      - "Mathias Drton"
+      - "Elizabeth Gross"
+      - "Dimitra Kosta"
+      - "Anton Leykin"
+      - "Andrew McCormack"
+      - "Seth Sullivant"
+      - "Daniel Windisch"
+    id: "arxiv:2511.15419"
+    type: paper
+    location: "https://arxiv.org/abs/2511.15419"
+    relationship: background
+    note: "arXiv:2511.15419v2 (2026). Abstract, Section 1, Theorem 1.1, Theorem 3.2, Section 4.1, Lemma 4.3, Section 4.3, and Theorem 4.8 read directly from arXiv PDF (Lemma 4.3 computes RLCT of I_{p,k,0} for p >= k+2 excluding p=3, k=2; Theorems 1.1 and 4.8 assert l_{kr} and m_{kr}=1 for arbitrary p >= k >= r >= 0, which via Theorem 3.2 gives (3/2, 1) at p=3, k=2, r=0 in apparent disagreement with our proved m_3 = 3); remaining sections unread, not invoked as an external axiom."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving all 11 of 11 compared theorems in comparator.json (zero external Lean barriers; PlanarCycleGramRLCT/Verify.lean checks axioms on all 126 public proved theorems and lemmas, including all 11 compared theorems; PlanarCycleGramRLCT/Sanity.lean provides 11 hypothesis-satisfiability witnesses and 60 paired affirmative and negative tests covering all 30 specification definitions, totaling 71 sanity theorems; the proved library uses zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 11 intentional Palomar Comparator sorry placeholders). Covers every n >= 3 for the Gaussian KL identity (n >= 1), Eq. (1), the Mellin-Gamma identity (0 < Re s < lambda_n) and Main Theorems 1-3; odd n >= 3 for Eq. (2), the odd leading constant and the odd polynomial expansion; even n >= 4 for Eq. (3) and the even expansion (remainder bounds for t >= 2n). The pair (lambda_n, m_n) is defined by its parity formula; no resolution-of-singularities definition of the real log canonical threshold is formalized. Excluded: the Section 7 shell-geometry cost identity, minimizers and face dimensions, and the finite checks for 3 <= n <= 8."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and PlanarCycleGramRLCT/Verify.lean axiom checks on the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the mathematical content of the 11 compared claims. The pair (lambda_n, m_n) is defined by its explicit parity formula (rlctVal, multVal); the theorems prove that lambda_n equals the integrability supremum rlctSup and is the location of a pole of exact order m_n of a continuation of zetaFun, and no resolution-of-singularities definition is formalized. The regression model is not formalized as a joint law: K is defined by its formula and the Gaussian KL identity shows it equals the edge-averaged unit-variance Gaussian KL divergence. Bochner integrals (laplaceZ, zetaFun, angInt, angIntLimit, evenIntegral, the sector integrals in Eq. (1) and the Mellin integral) take the value 0 on non-integrable functions, and the equalities involving them do not separately assert integrability; Main Theorem 2 uses the extended nonnegative integral. Main Theorem 3 continues zetaFun only to Re s < lambda_n + rho and states no Laurent coefficients or uniqueness. Eq. (5) and (7)-(9) are library lemmas only; the Section 7 shell-geometry analysis and the finite checks for 3 <= n <= 8 are excluded. All 11 of 11 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity checks)"
+  notes: "An automated statement-fidelity review recorded in PlanarCycleGramRLCT/fidelity.json mapped and compared every formal theorem statement (11/11) and every specification definition (30/30) in Challenge.lean against the informal mathematical statements, checking quantifiers, ranges, normalization, all 11 hypothesis-satisfiability witnesses, and all 53 flagged arithmetic/API footgun operations. Mechanically, the Lean 4.35.0 kernel checks the full build covering all 11 compared theorems in Solution.lean / comparator.json, 126 standalone #print axioms queries in PlanarCycleGramRLCT/Verify.lean (11 compared, 115 supporting), and PlanarCycleGramRLCT/Sanity.lean (11 hypothesis-satisfiability witnesses and 60 paired affirmative and negative tests covering all 30 specification definitions), with zero sorry outside Challenge.lean's 11 specification placeholders, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "PlanarCycleGramRLCT"
+  theorems:
+    - name: "lemma_gaussian_kl_identity"
+      informal: "Gaussian KL identity: for every n >= 1 and every u in (R^2)^n, the average over the n cycle edges of KL(N(0, 1) || N(u_i . u_{i+1}, 1)) equals K(u) = (1/(2n)) sum_i (u_i . u_{i+1})^2."
+    - name: "theorem_exact_integral_reduction"
+      informal: "Eq. (1): for n >= 3, t > 0 and L = (1/2) log(t/(2n)), Z_n(t) equals 2^n pi^{-(n-1)} e^{-(n-1)L} times the sum over k of the integrals over the closed radial sectors Q_k of e^{-b_k(q)} H(e^{L - b_k(q)}, h(q))."
+    - name: "theorem_angular_bounds_odd"
+      informal: "Eq. (2): for odd n >= 3 there are c, C > 0 such that the angular integral satisfies H(v, h) <= C exp(-c v^2) for all v > 0 and h in [0, 1]^{n-1}."
+    - name: "theorem_angular_bounds_even"
+      informal: "Eq. (3): for even n >= 4, H_infinity(h) = pi^{(n-1)/2} / sqrt(1 + |h|^2) for all h in R^{n-1}, and there is C > 0 with |H(v, h) - H_infinity(h)| <= C min(1, v^{-2}) for all v > 0 and h in [0, 1]^{n-1}."
+    - name: "theorem_even_cycle_expansion"
+      informal: "Eq. (4): for even n >= 4, the explicit constant C_n = 2^n pi^{-(n-1)/2} (2n)^{(n-1)/2} I_n, with I_n the integral over [0, infinity)^n of (sum_i e^{2 b_i(q)})^{-1/2}, is positive and there is M > 0 with |Z_n(t) - C_n t^{-(n-1)/2}| <= M t^{-(n-1)/2 - 1/4} for all t >= 2n."
+    - name: "theorem_odd_cycle_leading_const"
+      informal: "Eq. (6): for odd n >= 3, every section polytope volume V_k is positive, the explicit constant (2n)^{n/2} pi^{1 - n/2} sum_k V_k is positive, and Z_n(t) / (t^{-n/2} (log t)^{n-1}) tends to that constant as t -> infinity."
+    - name: "theorem_odd_cycle_poly_expansion"
+      informal: "Eqs. (7)-(9): for odd n >= 3 there are rho, M > 0 and a real polynomial P of degree n - 1 with leading coefficient equal to the odd leading constant such that |Z_n(t) - t^{-n/2} P(log t)| <= M t^{-n/2 - rho} for all t >= 2n."
+    - name: "theorem_mellin_gamma_identity"
+      informal: "Mellin-Gamma identity: for n >= 3 and complex s with 0 < Re s < lambda_n, Gamma(s) zeta_n(s) equals the integral over t > 0 of t^{s-1} Z_n(t)."
+    - name: "theorem_laplace_asymptotic"
+      informal: "Main Theorem 1: for every n >= 3 there is C > 0 such that Z_n(t) / (t^{-lambda_n} (log t)^{m_n - 1}) tends to C as t -> infinity, with (lambda_n, m_n) = ((n - 1)/2, 1) for even n and (n/2, n) for odd n."
+    - name: "theorem_rlct_supremum"
+      informal: "Main Theorem 2: for every n >= 3, the prior gives {K = 0} measure zero, for every real a >= 0 the extended integral of K^{-a} is finite if and only if a < lambda_n, and lambda_n equals the supremum rlctSup n of such a."
+    - name: "theorem_zeta_meromorphic_pole"
+      informal: "Main Theorem 3: for every n >= 3 there are rho > 0 and F, g : C -> C with F = zeta_n on Re s < lambda_n, F complex differentiable on {Re s < lambda_n + rho} minus {lambda_n}, g analytic at lambda_n with g(lambda_n) != 0, and F(s) = g(s) / (s - lambda_n)^{m_n} for s != lambda_n near lambda_n."

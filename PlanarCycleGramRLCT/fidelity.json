@@ -1,0 +1,792 @@
+{
+  "target": "PlanarCycleGramRLCT",
+  "spec_module": "Challenge",
+  "sources_sha256": "d42565fa79d0652ed29ec63eda1606f9296d89a0f500e9c306e638e9cc81d16e",
+  "schema_version": 2,
+  "discipline": "stat-ml",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "open_problems": [],
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "For every `n >= 1` and `u in (R^2)^n`, averaging the unit-variance Gaussian KL divergence `KL(N(0, 1) || N(u_i . u_{i+1}, 1))` uniformly over the `n` cycle edges equals `K(u) = (1 / (2n)) sum_{i=1}^n (u_i . u_{i+1})^2`.",
+      "lean_theorem": "PlanarCycleGramRLCT.lemma_gaussian_kl_identity",
+      "lean_statement_sha256": "2091caae0f12b47954ebbcb228360e6521f0dc72da8cc85d38e2f056bb0250f8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_lemma_gaussian_kl_identity"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "For every `n >= 3` and `t > 0`, with `L = (1/2) log(t / (2n))`, `Z_n(t) = 2^n pi^{-(n-1)} e^{-(n-1) L} sum_{k=1}^n int_{Q_k} e^{-b_k(q)} H(e^{L - b_k(q)}, h(q)) dq` (Eq. (1)).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "lean_statement_sha256": "0f7bbf86f0cd5f4d268ada02c689d0f8c36edcb8e5f29976b70741e055c2f7a3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_exact_integral_reduction"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "For every odd `n >= 3`, there exist `c, C > 0` such that `H(v, h) <= C exp(-c v^2)` uniformly for all `v > 0` and `h in [0, 1]^{n-1}` (Eq. (2)).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_angular_bounds_odd",
+      "lean_statement_sha256": "e57bcca293dcb50734aabb202d929161f9f91b23657f0c15b43427cef19c1c16",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For every even `n >= 4`, `H_inf(h) = pi^{(n-1)/2} / sqrt(1 + |h|^2)` for all `h in R^{n-1}`, and there exists `C > 0` such that `|H(v, h) - H_inf(h)| <= C min(1, v^{-2})` uniformly for all `v > 0` and `h in [0, 1]^{n-1}` (Eq. (3)).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "lean_statement_sha256": "db2e8ea2d53440d3d737eeb6ba6e6cba07c3f9f49c34e9e4d6e3806c0d6327e7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_even"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "For every even `n >= 4`, `evenConst n = 2^n pi^{-(n-1)/2} (2n)^{(n-1)/2} I_n > 0` and there exists `M > 0` such that `|Z_n(t) - evenConst n * t^{-(n-1)/2}| <= M t^{-(n-1)/2 - 1/4}` for all `t >= 2n` (Eq. (4)).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+      "lean_statement_sha256": "94b50a5e23b8195fa42113a73d0ac9a3cfec18b6eb3043927ff514a072cb3084",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_even"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "For every odd `n >= 3`, each section polytope volume `V_k` is strictly positive, `oddConst n = (2n)^{n/2} pi^{1 - n/2} sum_k V_k > 0`, and `Z_n(t) / (t^{-n/2} (log t)^{n-1}) -> oddConst n` as `t -> +inf` (Eq. (6)).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "lean_statement_sha256": "09c647aba95c5804c9bf1bc78ab33a4c6ddd49e0e173ee71d2b6f1463116fb0c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "For every odd `n >= 3`, there exist `rho, M > 0` and a real polynomial `P` of exact degree `n - 1` with leading coefficient `oddConst n` such that `|Z_n(t) - t^{-n/2} P(log t)| <= M t^{-n/2 - rho}` for all `t >= 2n` (Section 5, Eqs. (7)-(9)).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "lean_statement_sha256": "417e86df33ffeff7ee048d24622f458f3389b6fa94ca53cfb1dffed75159bb39",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "For every `n >= 3` and `s in C` with `0 < Re s < lambda_n`, `Gamma(s) zeta_n(s) = int_0^inf t^{s - 1} Z_n(t) dt` (Section 6).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+      "lean_statement_sha256": "198b9b799693eb187ec34b52b47126bb6a92ba9b500d18d3c8f58834193ec13f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_mellin_gamma_identity"
+    },
+    {
+      "claim_id": "C9",
+      "informal_statement": "For every fixed integer `n >= 3`, there exists a real constant `0 < C_n < inf` such that `lim_{t -> +inf} Z_n(t) / (t^{-lambda_n} (log t)^{m_n - 1}) = C_n`.",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "lean_statement_sha256": "cdd8fd9fb515aba7ca645b1a851338d9a031838fbc9661327d6ba537270847de",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic"
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "For every fixed integer `n >= 3`, `mu_n({K = 0}) = 0`, `int K^{-a} d mu_n < inf` holds if and only if `a < lambda_n` for all `a >= 0`, and `sup {a >= 0 : int K^{-a} d mu_n < inf} = lambda_n`.",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_rlct_supremum",
+      "lean_statement_sha256": "8c30a492b498524d035c6b4f7918318b6f0d9cf05ae7ec659d396c41ac289ada",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic"
+    },
+    {
+      "claim_id": "C11",
+      "informal_statement": "For every fixed integer `n >= 3`, `zeta_n(s) = int_{K > 0} exp(-s log K) d mu_n`, initially for `Re s < lambda_n`, admits a meromorphic continuation `F` to `{Re s < lambda_n + rho}` (`rho > 0`) that is holomorphic on `{Re s < lambda_n + rho} \\ {lambda_n}` and satisfies `F(s) = g(s) / (s - lambda_n)^{m_n}` near `s = lambda_n` with `g` analytic and nonzero at `s = lambda_n` (a pole of exact order `m_n` at `s = lambda_n`).",
+      "lean_theorem": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+      "lean_statement_sha256": "1bb4f6e11c5b0a66b395f4103e354015a9f742e2e820d610f85751f76ecc6896",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "PlanarCycleGramRLCT.klDiv",
+      "discipline": "stat-ml",
+      "canonical_reference": "Population KL for common uniform edge design, claims C1 and draft abstract",
+      "restrictions": [
+        "unit-variance Gaussian"
+      ],
+      "stated_in": [
+        "theorem",
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The joint density ratio cancels the common 1/n design factor. Averaging the conditional Gaussian divergences gives the squared cyclic means divided by 2n. C1 identifies the loss pointwise. Zero true mean and unit variance with a uniformly observed cycle edge. The joint law is implicit. See abstract, README.md, theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.cycNext",
+      "discipline": "stat-ml",
+      "canonical_reference": "Successor permutation on cyclic edge indices, ledger preamble",
+      "restrictions": [
+        "Cycle design for a fixed n, with n≥3 for the main results."
+      ],
+      "stated_in": [
+        "abstract",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The final edge returns to 0. At n=1 and 2 the indexed average in C1 still makes sense with a self-pair or a repeated unordered pair. Cycle design for a fixed n, with n≥3 for the main results. See abstract, theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.dot2",
+      "discipline": "stat-ml",
+      "canonical_reference": "Euclidean Gram matrix entry in dimension two, draft abstract",
+      "restrictions": [
+        "planar"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Exactly the two coordinate products summed, with no normalization by length. Zero vectors remain admissible. Planar vectors. See abstract, definition."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "discipline": "stat-ml",
+      "canonical_reference": "Relative entropy D(P₀ ‖ Pₘ) for Gaussian location families, C1",
+      "restrictions": [
+        "unit-variance Gaussian"
+      ],
+      "stated_in": [
+        "theorem",
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The true density weights the natural log of true over model. Integration of m²/2−my gives m²/2. This also checks the factor of two in K. True mean zero and common variance one. See abstract, theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "discipline": "stat-ml",
+      "canonical_reference": "Univariate Gaussian location density with unit scale, C1",
+      "restrictions": [
+        "unit-variance Gaussian"
+      ],
+      "stated_in": [
+        "theorem",
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The normalizer is 1/√(2π) and the exponent is the negative squared residual divided by two. Translation preserves the Gaussian mass one. Real scalar response and variance one. See definition, theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.pathH",
+      "discipline": "pure-math",
+      "canonical_reference": "Relative path scales, ledger Conventions and Scope",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The components are exp(bᵢ−bₖ) in increasing order excluding k. Sector membership gives precisely the intended range with ties at one."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.omitIdx",
+      "discipline": "pure-math",
+      "canonical_reference": "Increasing enumeration of a finite complement, ledger path convention",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The branch at k skips exactly k. Every other index occurs once."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.edgeSum",
+      "discipline": "pure-math",
+      "canonical_reference": "Logarithm of reciprocal edge radius product, ledger sector convention",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For radii exp(−qᵢ) this adjacent sum gives the negative log of the product, including the wrap."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.angInt",
+      "discipline": "pure-math",
+      "canonical_reference": "Scaled angular Lebesgue integral H, ledger C2–C4",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Product volume on the box retains unbounded directions for zero hᵢ. Gaussian domination works on these directions too. The compared uses have d=n−1 and v>0. The uniform estimates use the closed cube. See theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.angPot",
+      "discipline": "pure-math",
+      "canonical_reference": "Scaled path and closing potential, ledger angular convention",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The path uses squared sinc times each squared coordinate. The closing term occurs once and summing hᵢwᵢ/v gives the required dot product divided by v. Positive scale in the angular change of variables. See theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.closingTrig",
+      "discipline": "pure-math",
+      "canonical_reference": "Cyclic angular closure modulo π, ledger angular convention",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The n−1 path right-angle shifts give an odd number of shifts when n is even, turning the squared cosine into squared sine. Odd n retains squared cosine."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.sincFun",
+      "discipline": "pure-math",
+      "canonical_reference": "Continuous unnormalized cardinal sine, ledger angular convention",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The branch at zero restores the limit one. There is no extra π in the argument."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.angBox",
+      "discipline": "pure-math",
+      "canonical_reference": "Scaled fundamental angular interval in each variable, ledger angular convention",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The absolute product condition gives exactly the closed half-width πv/2 before rescaling. It does not divide by a potentially zero weight."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.radialSector",
+      "discipline": "pure-math",
+      "canonical_reference": "Maximal edge-sum cones, ledger C2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "All q are nonnegative and every bᵢ≤bₖ. Distinct edge forms for n≥3 make the finitely many tie hyperplanes null."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.laplaceZ",
+      "discipline": "stat-ml",
+      "canonical_reference": "Prior Laplace transform of population KL, draft abstract and C9",
+      "restrictions": [
+        "closed planar unit disk"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "This expectation uses the entire product prior and a negative exponential. No data-dependent likelihood or posterior is asserted. Fixed n and the specified disk prior and loss. See abstract, project.description."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.priorMeasure",
+      "discipline": "stat-ml",
+      "canonical_reference": "Independent product probability law, ledger preamble and draft abstract",
+      "restrictions": [
+        "closed planar unit disk"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Finite product of normalized marginals gives mass one. Its support is Dⁿ although the configuration type admits arbitrary vectors. Independent identical uniform disk marginals. See abstract, README.md."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.diskMeasure",
+      "discipline": "stat-ml",
+      "canonical_reference": "Uniform planar area probability on D, ledger preamble",
+      "restrictions": [
+        "closed planar unit disk"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Restricting two-dimensional product volume then scaling by 1/π gives mass one because the area is π. This produces radial density 2r. Area-uniform disk prior. See abstract, README.md."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.unitDisk",
+      "discipline": "stat-ml",
+      "canonical_reference": "Closed Euclidean unit ball in the plane, ledger preamble",
+      "restrictions": [
+        "closed planar unit disk"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The quadratic inequality includes the circle and origin. No norm on a product type changes the shape. Radius one in two dimensions. See abstract, definition."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.angIntLimit",
+      "discipline": "pure-math",
+      "canonical_reference": "Rank-one Gaussian quadratic integral, ledger C4",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The form has matrix I+hhᵀ with determinant 1+Σhᵢ². This recovers the normalization for arbitrary real h, even outside the cube."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.evenConst",
+      "discipline": "pure-math",
+      "canonical_reference": "Leading coefficient in the even expansion, ledger C5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Combining the angular Gaussian factor with π^(−d) yields π^(−d/2). Rescaling exp(−dL) gives (2n)^(d/2) times the power of t. Used for even n≥4. See theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.evenIntegral",
+      "discipline": "pure-math",
+      "canonical_reference": "Orthant integral Iₙ, ledger even constant",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The denominator includes all edges. Factoring exp(bₖ) gives exp(−bₖ)/√(1+Σhᵢ²) for the reciprocal on each sector."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.oddConst",
+      "discipline": "pure-math",
+      "canonical_reference": "Leading logarithmic coefficient, ledger C6–C7",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The sum uses all n projected volumes once, weighted by (2n)^(n/2) π^(1−n/2). No factorial or extra surface factor enters. Used for odd n≥3. See theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.sectionVol",
+      "discipline": "pure-math",
+      "canonical_reference": "Free-coordinate Lebesgue volume, ledger odd constant",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The measure is on y, so the tilted hyperplane Jacobian √2 does not enter. Boundedness ensures finite real conversion. Projection omitting z at the successor of k. See definition, scope."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.sectionPolytope",
+      "discipline": "pure-math",
+      "canonical_reference": "Slice of the radial cone at bₖ=1, ledger odd constant",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The lift imposes equality and the inequalities test all vertices and edges. Choosing the two distinguished coordinates 1/2 and all others 1/4 gives a relative interior point for n≥3."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.liftSection",
+      "discipline": "pure-math",
+      "canonical_reference": "Affine parametrization of bₖ=1, ledger odd constant",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Inserting 1−zₖ at the successor enforces the required sum even across the wrap. The exceptional singleton branch cannot arise. The section interpretation needs distinct endpoints, guaranteed by n≥3. See theorem, README.md."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.unomitIdx",
+      "discipline": "pure-math",
+      "canonical_reference": "Inverse index on the complement, ledger free coordinates",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The inequality proof excludes the missing index. Entries after it map back by exactly one and all earlier entries keep their order."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.zetaFun",
+      "discipline": "stat-ml",
+      "canonical_reference": "Negative-exponent Mellin zeta transform of the KL loss, C8 and C11",
+      "restrictions": [
+        "Positive K in the integral. Initial Re s<λ, continued only to Re s<λ+ρ with the pole removed."
+      ],
+      "stated_in": [
+        "abstract",
+        "theorem",
+        "README.md"
+      ],
+      "fidelity": "exact",
+      "notes": "The convention K^(−s) puts the leading singularity at positive λ. C10 controls the initial half-plane. C11 supplies an extension through a punctured larger half-plane. Positive K in the integral. Initial Re s<λ, continued only to Re s<λ+ρ with the pole removed. See abstract, theorem, README.md."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.rlctVal",
+      "discipline": "stat-ml",
+      "canonical_reference": "Global integrability threshold of the nonnegative loss, C10",
+      "restrictions": [
+        "n ≥ 3"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The parity expression alone proposes a number. C10 ties it to the full inverse-moment cutoff and C11 to a pole at that point. Global threshold for this prior and cyclic loss with n≥3. No resolution-based invariant is constructed. See abstract, project.description, README.md."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.multVal",
+      "discipline": "stat-ml",
+      "canonical_reference": "Order of the leading zeta pole in singular learning theory, C9 and C11",
+      "restrictions": [
+        "Multiplicity at the specified global threshold for n≥3."
+      ],
+      "stated_in": [
+        "abstract",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "A nonvanishing analytic numerator forces the stated order, which is one plus the log exponent in C9. This rules out cancellation. Multiplicity at the specified global threshold for n≥3. See abstract, theorem."
+    },
+    {
+      "decl": "PlanarCycleGramRLCT.rlctSup",
+      "discipline": "stat-ml",
+      "canonical_reference": "Critical exponent for finite inverse moments under the prior, C10",
+      "restrictions": [
+        "a ≥ 0"
+      ],
+      "stated_in": [
+        "theorem",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The extended integral retains infinity even though ordinary integrals are total. Nonnegative a includes zero and the strict cutoff excludes λ. Nonnegative exponents and global integration against the stated product prior. See abstract, theorem."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PlanarCycleGramRLCT.angBox",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "Only the constant real 2 divides πv. A vanishing weight leaves its coordinate free for positive v."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.angInt",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "On the box, |sinc x| ≥ 2/π for |x| ≤ π/2 including zero. The measurable integrand is dominated by exp(−4Σwᵢ²/π²) for v>0, even along free coordinates."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.angIntLimit",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The exponent is at most −Σwᵢ² for every h. Continuous Gaussian domination gives finite volume integral."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.angIntLimit",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Both quadratic terms in the exponent are real. The dimension is d and no natural difference occurs."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.angPot",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "Both quotient arguments divide by v. C2 uses an exponential and C3–C4 require v>0. At the unused v=0 the total potential reduces to Σwᵢ²."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.diskMeasure",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The extended inverse acts on finite positive π. Restricted disk area π therefore has normalized mass one."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.evenConst",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "Each half exponent divides by real 2. The bases π and 2n are positive for the even n≥4 in C5."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.evenConst",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The cast of n precedes subtraction. The exponent uses the signed real difference n−1."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.evenIntegral",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "For n≥4 the sum has positive exponential terms and its square root is positive. Empty-sum inversion at n=0 is outside C5."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.evenIntegral",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "On the orthant the radicand is at least exp(2 max qᵢ) for positive n. Its inverse square root is continuous there and bounded by the integrable exp(−Σqᵢ/n)."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.klDiv",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "Every claim uses n≥1, so the real denominator 2n is positive. The empty-cycle value zero cannot enter."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.laplaceZ",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "K is continuous and lies in [0,1/2] on the product support. The integrand is bounded by exp(|t|/2) under a probability measure."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.lemma_gaussian_kl_identity",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The C1 premise n≥1 ensures 1/n is a genuine uniform weight even for one index."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.liftSection",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "For n≥3 the free dimension is n−1 and k⁺ differs from k. The inserted 1−zₖ uses real subtraction. The singleton fallback cannot apply."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.oddConst",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The division n/2 is real, preserving the half unit for odd n. Both power bases are positive for n≥3."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.oddConst",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The difference 1−n/2 is real and can be negative as required in the π exponent."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.omitIdx",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Under n≥3 this domain has exactly n−1 entries. Incrementing j≥k skips k and stays below n."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.pathH",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The predecessor is the true path dimension since n≥3. The difference of edge sums is taken in the reals."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.rlctSup",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "C10 identifies the defining set with [0,λ) and λ>0. It contains 0 and has a finite upper bound. Neither real supremum default applies."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.rlctVal",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "Both branches divide by real 2, producing the intended half integers without rounding."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.rlctVal",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Even n is cast to real before losing one. The signed value at zero is −1/2, outside the theorem range."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.sectionPolytope",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The free dimension n−1 is at least two in the odd-cycle claims. All n inequalities are tested after lifting."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.sectionVol",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The constraints bound each free coordinate between zero and one. This closed set has finite coordinate volume, so conversion cannot erase infinity. C6 also requires strict positivity."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.sectionVol",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The underlying free-coordinate volume uses n−1 natural indices, genuinely the predecessor for every n≥3."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.sincFun",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The zero branch explicitly gives one, the continuous limit. Only nonzero x reaches sin x divided by x."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The half exponent uses real 2, the square root denominator is ≥1, and v>0 makes v^(−2) the ordinary reciprocal square."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The radicand 1+Σhᵢ² is at least one even for unrestricted real h, so the root is genuine."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The vector dimension is n−1≥3. In the power of π the difference takes place after casting to real."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_odd",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Odd n≥3 gives dimension n−1≥2 for both h and H. No empty-vector restriction replaces the cube."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The divisors 2 and 4 are positive real constants and t≥2n>0. The quarter is in the exponent."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Subtraction in the residual, cast dimension and exponent is real throughout. The error exponent actually decreases by a quarter."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "L divides by 2 and by 2n with n≥3, so t>0 gives a positive logarithm argument even for t<2n."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The logarithm is ordinary on t/(2n)>0. The measurable angular integral is bounded by a fixed Gaussian integral, and on Qₖ the remaining factor is at most exp(−Σqᵢ/n), integrable on the orthant."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The angular dimension n−1≥2 is exact. Both prefactor differences involving n use real arithmetic."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "For t>1 both factors in the denominator are positive. Changing values at t≤1 cannot change the limit at positive infinity."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "On the eventual ray t>1 the logarithm is the positive natural logarithm. Its total values elsewhere are immaterial."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Multiplicity is 1 or n≥3. The logarithmic exponent is exactly 0 or n−1, with no loss to truncation."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "For σ=Re s in (0,λ), Tonelli applied to the norm and C10 give Γ(σ) ∫ K^(−σ) dμ finite, ignoring the null zero set. Positive t fixes the complex power branch."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The power exponent s−1 is complex. There is no natural predecessor, even for Re s below one."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The half exponent is real and t>1 eventually makes the entire product denominator positive."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "Only the tail t>1 matters for this limit, so log has its ordinary positive-input meaning."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Odd n≥3 ensures the natural power of log is n−1≥2."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The half is computed over the reals and the bases t≥2n are positive for both powers."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The logarithm is evaluated at t≥2n≥6. Required degree n−1≥2 excludes the zero polynomial whose natural degree would be zero."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The degree n−1 is a true predecessor because n≥3. The subtraction of ρ in the error exponent is real."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "Equality to the quotient holds only in a punctured neighborhood. There s−λ is nonzero and m≥1. The analytic numerator is nonzero at the center."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "The difference s−λ lies in the complex field. The natural exponent m is used intact."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The model density is positive for all finite real m,y. The ratio uses the null density in the numerator and never divides by zero."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The positive ratio has log m²/2−my. Its absolute value is integrable against the standard Gaussian by the finite first absolute moment."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "kind": "division_operator",
+      "disposition": "benign",
+      "justification": "The standard deviation is one. The normalizer inverts a positive √(2π) and the exponent divides by the positive real constant 2."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "The root argument 2π is strictly positive. The density uses the positive square root."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.unomitIdx",
+      "kind": "nat_truncating_sub",
+      "disposition": "benign",
+      "justification": "Distinct indices require n≥2. The decrement occurs only when i exceeds the omitted index, hence i≥1 and the result fits the predecessor dimension."
+    },
+    {
+      "declaration": "PlanarCycleGramRLCT.zetaFun",
+      "kind": "junk_value_api",
+      "disposition": "benign",
+      "justification": "Restriction to K>0 gives the ordinary real log inside the complex exponential. Its norm is K^(−Re s), integrable by C10 for 0≤Re s<λ and bounded for Re s<0. Continuation uses F beyond this domain."
+    }
+  ]
+}

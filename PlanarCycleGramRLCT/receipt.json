@@ -1,0 +1,4558 @@
+{
+  "status": "PASS",
+  "verify_file": "PlanarCycleGramRLCT/Verify.lean",
+  "print_axioms_statements": 126,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 142,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.angBox",
+      "snippet": "{w : Fin d → ℝ | ∀ i : Fin d, |h i * w i| ≤ Real.pi * v / 2}",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.angInt",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.angIntLimit",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 155,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.angIntLimit",
+      "snippet": "∫ w : Fin d → ℝ, Real.exp (-(∑ i : Fin d, w i ^ 2) - (∑ i : Fin d, h i * w i) ^ 2)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 146,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.angPot",
+      "snippet": "(∑ i : Fin d, w i ^ 2 * (sincFun (h i * w i / v)) ^ 2) +",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.diskMeasure",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 164,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.evenConst",
+      "snippet": "(2 : ℝ) ^ n * Real.pi ^ (-(((n : ℝ) - 1) / 2)) *",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 164,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.evenConst",
+      "snippet": "(2 : ℝ) ^ n * Real.pi ^ (-(((n : ℝ) - 1) / 2)) *",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.evenIntegral",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 160,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.evenIntegral",
+      "api": "Real.sqrt",
+      "snippet": "(Real.sqrt (∑ i : Fin n, Real.exp (2 * edgeSum q i)))⁻¹",
+      "details": [
+        "Real.sqrt",
+        "MeasureTheory.integral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 80,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.klDiv",
+      "snippet": "(1 / (2 * (n : ℝ))) * ∑ i : Fin n, (dot2 (u i) (u (cycNext i))) ^ 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.laplaceZ",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 192,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.lemma_gaussian_kl_identity",
+      "snippet": "(1 / (n : ℝ)) * ∑ i : Fin n, unitVarGaussianKL (dot2 (u i) (u (cycNext i))) = klDiv u",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 168,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.liftSection",
+      "snippet": "def liftSection {n : ℕ} (k : Fin n) (y : Fin (n - 1) → ℝ) (i : Fin n) : ℝ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 185,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.oddConst",
+      "snippet": "(2 * (n : ℝ)) ^ ((n : ℝ) / 2) * Real.pi ^ (1 - (n : ℝ) / 2) * ∑ k : Fin n, sectionVol n k",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 185,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.oddConst",
+      "snippet": "(2 * (n : ℝ)) ^ ((n : ℝ) / 2) * Real.pi ^ (1 - (n : ℝ) / 2) * ∑ k : Fin n, sectionVol n k",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.omitIdx",
+      "snippet": "def omitIdx {n : ℕ} (k : Fin n) (j : Fin (n - 1)) : Fin n :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 129,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.pathH",
+      "snippet": "noncomputable def pathH {n : ℕ} (k : Fin n) (q : Fin n → ℝ) (j : Fin (n - 1)) : ℝ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.rlctSup",
+      "api": "sSup",
+      "snippet": "sSup {a : ℝ | 0 ≤ a ∧ ∫⁻ u, (ENNReal.ofReal (klDiv u)) ^ (-a) ∂(priorMeasure n) < ⊤}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 88,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.rlctVal",
+      "snippet": "if Even n then ((n : ℝ) - 1) / 2 else (n : ℝ) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 88,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.rlctVal",
+      "snippet": "if Even n then ((n : ℝ) - 1) / 2 else (n : ℝ) / 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 175,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.sectionPolytope",
+      "snippet": "def sectionPolytope (n : ℕ) (k : Fin n) : Set (Fin (n - 1) → ℝ) :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 181,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.sectionVol",
+      "api": ".toReal",
+      "snippet": "(volume (sectionPolytope n k)).toReal",
+      "details": [
+        ".toReal",
+        "ENNReal.toReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.sectionVol",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 134,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.sincFun",
+      "snippet": "if x = 0 then 1 else Real.sin x / x",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "snippet": "Real.pi ^ (((n : ℝ) - 1) / 2) / Real.sqrt (1 + ∑ i : Fin (n - 1), h i ^ 2)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "api": "Real.sqrt",
+      "snippet": "Real.pi ^ (((n : ℝ) - 1) / 2) / Real.sqrt (1 + ∑ i : Fin (n - 1), h i ^ 2)) ∧",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 216,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+      "snippet": "(∀ h : Fin (n - 1) → ℝ,",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 209,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_odd",
+      "snippet": "∀ v : ℝ, 0 < v → ∀ h : Fin (n - 1) → ℝ, (∀ i, 0 ≤ h i ∧ h i ≤ 1) →",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 230,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+      "snippet": "|laplaceZ n t - evenConst n * t ^ (-(((n : ℝ) - 1) / 2))| ≤",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 230,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+      "snippet": "|laplaceZ n t - evenConst n * t ^ (-(((n : ℝ) - 1) / 2))| ≤",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 198,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "snippet": "let L : ℝ := (1 / 2) * Real.log (t / (2 * (n : ℝ)))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 198,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "api": "Real.log",
+      "snippet": "let L : ℝ := (1 / 2) * Real.log (t / (2 * (n : ℝ)))",
+      "details": [
+        "Real.log",
+        "MeasureTheory.integral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 200,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+      "snippet": "(2 : ℝ) ^ n * Real.pi ^ (-((n : ℝ) - 1)) * Real.exp (-((n : ℝ) - 1) * L) *",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 268,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "snippet": "(fun t : ℝ => laplaceZ n t / (t ^ (-(rlctVal n)) * (Real.log t) ^ (multVal n - 1)))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 268,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "api": "Real.log",
+      "snippet": "(fun t : ℝ => laplaceZ n t / (t ^ (-(rlctVal n)) * (Real.log t) ^ (multVal n - 1)))",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 268,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+      "snippet": "(fun t : ℝ => laplaceZ n t / (t ^ (-(rlctVal n)) * (Real.log t) ^ (multVal n - 1)))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 260,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+      "snippet": "∫ t in Set.Ioi (0 : ℝ), ((t : ℂ) ^ (s - 1)) * (laplaceZ n t : ℂ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 240,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "snippet": "(fun t : ℝ => laplaceZ n t / (t ^ (-((n : ℝ) / 2)) * (Real.log t) ^ (n - 1)))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 240,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "api": "Real.log",
+      "snippet": "(fun t : ℝ => laplaceZ n t / (t ^ (-((n : ℝ) / 2)) * (Real.log t) ^ (n - 1)))",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 240,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+      "snippet": "(fun t : ℝ => laplaceZ n t / (t ^ (-((n : ℝ) / 2)) * (Real.log t) ^ (n - 1)))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 251,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "snippet": "|laplaceZ n t - t ^ (-((n : ℝ) / 2)) * P.eval (Real.log t)| ≤",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 249,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "api": ".natDegree",
+      "snippet": "0 < ρ ∧ 0 < M ∧ P.natDegree = n - 1 ∧ P.leadingCoeff = oddConst n ∧",
+      "details": [
+        ".natDegree",
+        "Real.log",
+        "Polynomial.natDegree"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 249,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+      "snippet": "0 < ρ ∧ 0 < M ∧ P.natDegree = n - 1 ∧ P.leadingCoeff = oddConst n ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 295,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+      "snippet": "F s = g s / (s - (rlctVal n : ℂ)) ^ (multVal n)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 295,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+      "snippet": "F s = g s / (s - (rlctVal n : ℂ)) ^ (multVal n)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 76,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "snippet": "∫ y : ℝ, Real.log (unitVarNormalPDF 0 y / unitVarNormalPDF m y) * unitVarNormalPDF 0 y",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 76,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "api": "Real.log",
+      "snippet": "∫ y : ℝ, Real.log (unitVarNormalPDF 0 y / unitVarNormalPDF m y) * unitVarNormalPDF 0 y",
+      "details": [
+        "Real.log",
+        "MeasureTheory.integral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "division_operator",
+      "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "snippet": "(Real.sqrt (2 * Real.pi))⁻¹ * Real.exp (-((y - m) ^ 2) / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "api": "Real.sqrt",
+      "snippet": "(Real.sqrt (2 * Real.pi))⁻¹ * Real.exp (-((y - m) ^ 2) / 2)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 119,
+      "kind": "nat_truncating_sub",
+      "declaration": "PlanarCycleGramRLCT.unomitIdx",
+      "snippet": "def unomitIdx {n : ℕ} (m i : Fin n) (h : i ≠ m) : Fin (n - 1) :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 101,
+      "kind": "junk_value_api",
+      "declaration": "PlanarCycleGramRLCT.zetaFun",
+      "api": ".log",
+      "snippet": "∫ u in {u | 0 < klDiv u}, Complex.exp (-s * Complex.log (klDiv u : ℂ)) ∂(priorMeasure n)",
+      "details": [
+        ".log",
+        "MeasureTheory.integral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 11,
+    "exact_lean_claims": 11,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 11,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "PlanarCycleGramRLCT",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PlanarCycleGramRLCT/Sanity.lean",
+  "source_files": 11,
+  "sources_sha256": "d42565fa79d0652ed29ec63eda1606f9296d89a0f500e9c306e638e9cc81d16e",
+  "per_file_sha256": {
+    "PlanarCycleGramRLCT.lean": "ee702224ab6ea8ffe25d47b457fb5eb76ebf886f01832b9cdbc518d8e7c36553",
+    "PlanarCycleGramRLCT/Defs.lean": "1787d89efcc569b7534aa4d3eb319592993ad023dc22e48d0cf95c8799f39269",
+    "PlanarCycleGramRLCT/PolytopeTriangulation.lean": "11b5213e3f4acab3dbbf9ba75175f076dc478f910122a4291e5b840ee31e9e32",
+    "PlanarCycleGramRLCT/Sanity.lean": "f785d2ab4982debea91b3d483c571f8204386b8bbaca307bdd3f13da79d5f9f2",
+    "PlanarCycleGramRLCT/Section1.lean": "7ffbb3002704590a4f5ac8fcb118ec6a780f69c9dd157e3256c19677df6e95c4",
+    "PlanarCycleGramRLCT/Section2.lean": "2dd8c0431e1d42a7d33392c2a170b65aa5847f702ecfbb96e7c9da5398652580",
+    "PlanarCycleGramRLCT/Section3.lean": "bd66914f8151410eab8e4c61e5433584b429ce8951e78b77c2047607ca75b920",
+    "PlanarCycleGramRLCT/Section4.lean": "b3030bb0bf397d0d5b3d18c99a39ed3d29d5718ef441f6218dfac71e9f561a5a",
+    "PlanarCycleGramRLCT/Section5.lean": "9abd6f522f378cbdca87d22953dee59f3cff90cdcc1e48d99f00cfbda2cc4e64",
+    "PlanarCycleGramRLCT/Section6.lean": "bba96b2eb2e0b01d7c929dcac471385d31e6cc4e172dc44e1205a3cb8f14f3f0",
+    "PlanarCycleGramRLCT/Verify.lean": "37af6c4e762928ae90ea852c750cfb8579c0fab32af1a9b16170ffd8e29c3f5c"
+  },
+  "inputs_sha256": {
+    "PlanarCycleGramRLCT/Verify.lean": "37af6c4e762928ae90ea852c750cfb8579c0fab32af1a9b16170ffd8e29c3f5c",
+    "PlanarCycleGramRLCT.lean": "ee702224ab6ea8ffe25d47b457fb5eb76ebf886f01832b9cdbc518d8e7c36553",
+    "PlanarCycleGramRLCT/Defs.lean": "1787d89efcc569b7534aa4d3eb319592993ad023dc22e48d0cf95c8799f39269",
+    "PlanarCycleGramRLCT/PolytopeTriangulation.lean": "11b5213e3f4acab3dbbf9ba75175f076dc478f910122a4291e5b840ee31e9e32",
+    "PlanarCycleGramRLCT/Section1.lean": "7ffbb3002704590a4f5ac8fcb118ec6a780f69c9dd157e3256c19677df6e95c4",
+    "PlanarCycleGramRLCT/Section2.lean": "2dd8c0431e1d42a7d33392c2a170b65aa5847f702ecfbb96e7c9da5398652580",
+    "PlanarCycleGramRLCT/Section3.lean": "bd66914f8151410eab8e4c61e5433584b429ce8951e78b77c2047607ca75b920",
+    "PlanarCycleGramRLCT/Section4.lean": "b3030bb0bf397d0d5b3d18c99a39ed3d29d5718ef441f6218dfac71e9f561a5a",
+    "PlanarCycleGramRLCT/Section5.lean": "9abd6f522f378cbdca87d22953dee59f3cff90cdcc1e48d99f00cfbda2cc4e64",
+    "PlanarCycleGramRLCT/Section6.lean": "bba96b2eb2e0b01d7c929dcac471385d31e6cc4e172dc44e1205a3cb8f14f3f0",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "4dd7dbe10d7208125a98fdee9b5b4e2851ed2612a08bd55d4e6f5c9feb8bda57"
+  },
+  "per_file_code_signatures": {
+    "PlanarCycleGramRLCT.lean": {
+      "code_sha256": "97d29427f9488685698b2785debe356847e6b0282bb107169b6d97e7c41277ef",
+      "code_lines": 9,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Defs.lean": {
+      "code_sha256": "12987c31e3a55a1e9b0356632702de2d0a8dd4f1f579bde1517592a8a8c0fd0b",
+      "code_lines": 92,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/PolytopeTriangulation.lean": {
+      "code_sha256": "dd2d95062d3e10b418105167ab972349e69b849b9db379ca9215eefb649a3543",
+      "code_lines": 1600,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "mod_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "mod_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ],
+        [
+          399,
+          false,
+          "decl_doc"
+        ],
+        [
+          430,
+          false,
+          "decl_doc"
+        ],
+        [
+          448,
+          false,
+          "mod_doc"
+        ],
+        [
+          448,
+          false,
+          "decl_doc"
+        ],
+        [
+          1096,
+          false,
+          "mod_doc"
+        ],
+        [
+          1096,
+          false,
+          "decl_doc"
+        ],
+        [
+          1098,
+          false,
+          "decl_doc"
+        ],
+        [
+          1100,
+          false,
+          "decl_doc"
+        ],
+        [
+          1160,
+          false,
+          "decl_doc"
+        ],
+        [
+          1207,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Sanity.lean": {
+      "code_sha256": "8f1219bfa3626d927725eee80f7291822b027bcc2e846c1e8c69165cf8aadb50",
+      "code_lines": 259,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "mod_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Section1.lean": {
+      "code_sha256": "1f4ab908b3bdea082235370f4af165c3bb2c54ae045e14885304526e77f88553",
+      "code_lines": 1814,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "mod_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          375,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "mod_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          409,
+          false,
+          "decl_doc"
+        ],
+        [
+          413,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          531,
+          false,
+          "decl_doc"
+        ],
+        [
+          725,
+          false,
+          "decl_doc"
+        ],
+        [
+          759,
+          false,
+          "decl_doc"
+        ],
+        [
+          945,
+          false,
+          "mod_doc"
+        ],
+        [
+          945,
+          false,
+          "decl_doc"
+        ],
+        [
+          958,
+          false,
+          "decl_doc"
+        ],
+        [
+          969,
+          false,
+          "decl_doc"
+        ],
+        [
+          974,
+          false,
+          "decl_doc"
+        ],
+        [
+          1011,
+          false,
+          "decl_doc"
+        ],
+        [
+          1018,
+          false,
+          "mod_doc"
+        ],
+        [
+          1018,
+          false,
+          "decl_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1148,
+          false,
+          "decl_doc"
+        ],
+        [
+          1291,
+          false,
+          "decl_doc"
+        ],
+        [
+          1398,
+          false,
+          "decl_doc"
+        ],
+        [
+          1460,
+          false,
+          "decl_doc"
+        ],
+        [
+          1498,
+          false,
+          "decl_doc"
+        ],
+        [
+          1518,
+          false,
+          "decl_doc"
+        ],
+        [
+          1566,
+          false,
+          "decl_doc"
+        ],
+        [
+          1587,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Section2.lean": {
+      "code_sha256": "2ad958b2d191aacd9acc846123f85e98645e2c27e6a7c335d61a438583fe817e",
+      "code_lines": 985,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "mod_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "mod_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ],
+        [
+          433,
+          false,
+          "mod_doc"
+        ],
+        [
+          433,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ],
+        [
+          515,
+          false,
+          "decl_doc"
+        ],
+        [
+          654,
+          false,
+          "decl_doc"
+        ],
+        [
+          664,
+          false,
+          "mod_doc"
+        ],
+        [
+          664,
+          false,
+          "decl_doc"
+        ],
+        [
+          828,
+          false,
+          "decl_doc"
+        ],
+        [
+          891,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Section3.lean": {
+      "code_sha256": "31f6c023820d3ad099eb85f18b7e27d8d69a15f421fd06dafb066c67f0958938",
+      "code_lines": 491,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Section4.lean": {
+      "code_sha256": "c47891c1dd995920e29f3f5d9f66c77a4c4783cd21f95d666048c77d5efbcab3",
+      "code_lines": 1313,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "mod_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          385,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "mod_doc"
+        ],
+        [
+          457,
+          false,
+          "decl_doc"
+        ],
+        [
+          486,
+          false,
+          "decl_doc"
+        ],
+        [
+          504,
+          false,
+          "decl_doc"
+        ],
+        [
+          518,
+          false,
+          "decl_doc"
+        ],
+        [
+          528,
+          false,
+          "decl_doc"
+        ],
+        [
+          540,
+          false,
+          "decl_doc"
+        ],
+        [
+          579,
+          false,
+          "decl_doc"
+        ],
+        [
+          591,
+          false,
+          "decl_doc"
+        ],
+        [
+          598,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ],
+        [
+          685,
+          false,
+          "mod_doc"
+        ],
+        [
+          685,
+          false,
+          "decl_doc"
+        ],
+        [
+          698,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          805,
+          false,
+          "decl_doc"
+        ],
+        [
+          808,
+          false,
+          "decl_doc"
+        ],
+        [
+          863,
+          false,
+          "decl_doc"
+        ],
+        [
+          915,
+          false,
+          "decl_doc"
+        ],
+        [
+          1197,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Section5.lean": {
+      "code_sha256": "fabd6c7d8d247df7773eb37d8ff8ffd1983dfcf5e0fbf0ad39bb5c24b0a22bb3",
+      "code_lines": 2286,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ],
+        [
+          438,
+          false,
+          "mod_doc"
+        ],
+        [
+          438,
+          false,
+          "decl_doc"
+        ],
+        [
+          694,
+          false,
+          "mod_doc"
+        ],
+        [
+          694,
+          false,
+          "decl_doc"
+        ],
+        [
+          697,
+          false,
+          "decl_doc"
+        ],
+        [
+          700,
+          false,
+          "decl_doc"
+        ],
+        [
+          773,
+          false,
+          "decl_doc"
+        ],
+        [
+          786,
+          false,
+          "decl_doc"
+        ],
+        [
+          972,
+          false,
+          "decl_doc"
+        ],
+        [
+          1687,
+          false,
+          "decl_doc"
+        ],
+        [
+          1874,
+          false,
+          "mod_doc"
+        ],
+        [
+          1874,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Section6.lean": {
+      "code_sha256": "8af2ba5faa328e618950f6841d5a375355e0d4a87ca20f3ae6af65fa9d45be5e",
+      "code_lines": 1308,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "mod_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          460,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "mod_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          672,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PlanarCycleGramRLCT/Verify.lean": {
+      "code_sha256": "4b0f7b50b8ca0f60bc8590d0940ae4a62fa88c8c1bb4c225e405ace2e35c65c8",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "4dd7dbe10d7208125a98fdee9b5b4e2851ed2612a08bd55d4e6f5c9feb8bda57",
+    "lakefile.toml": "352df94d55dc1a25b09508c5d1bf67df61903a34bd061208f9a028724229b175"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PlanarCycleGramRLCT.Sanity.dot2_pos",
+      "PlanarCycleGramRLCT.Sanity.sincFun_pos",
+      "PlanarCycleGramRLCT.Sanity.angIntLimit_pos",
+      "PlanarCycleGramRLCT.Sanity.rlctSup_neg",
+      "PlanarCycleGramRLCT.Sanity.klDiv_pos",
+      "PlanarCycleGramRLCT.Sanity.sincFun_neg",
+      "PlanarCycleGramRLCT.Sanity.rlctVal_neg",
+      "PlanarCycleGramRLCT.Sanity.cycNext_neg",
+      "PlanarCycleGramRLCT.Sanity.evenIntegral_pos",
+      "PlanarCycleGramRLCT.Sanity.priorMeasure_neg",
+      "PlanarCycleGramRLCT.Sanity.multVal_neg",
+      "PlanarCycleGramRLCT.Sanity.radialSector_pos",
+      "PlanarCycleGramRLCT.Sanity.angBox_neg",
+      "PlanarCycleGramRLCT.Sanity.cycNext_pos",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_even",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_even_cycle_expansion",
+      "PlanarCycleGramRLCT.Sanity.dot2_neg",
+      "PlanarCycleGramRLCT.Sanity.sectionPolytope_neg",
+      "PlanarCycleGramRLCT.Sanity.sectionVol_neg",
+      "PlanarCycleGramRLCT.Sanity.diskMeasure_neg",
+      "PlanarCycleGramRLCT.Sanity.unitVarGaussianKL_neg",
+      "PlanarCycleGramRLCT.Sanity.angInt_neg",
+      "PlanarCycleGramRLCT.Sanity.zetaFun_pos",
+      "PlanarCycleGramRLCT.Sanity.evenConst_pos",
+      "PlanarCycleGramRLCT.Sanity.closingTrig_neg",
+      "PlanarCycleGramRLCT.Sanity.angInt_pos",
+      "PlanarCycleGramRLCT.Sanity.oddConst_neg",
+      "PlanarCycleGramRLCT.Sanity.pathH_pos",
+      "PlanarCycleGramRLCT.Sanity.unomitIdx_pos",
+      "PlanarCycleGramRLCT.Sanity.zetaFun_neg",
+      "PlanarCycleGramRLCT.Sanity.multVal_pos",
+      "PlanarCycleGramRLCT.Sanity.omitIdx_neg",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic",
+      "PlanarCycleGramRLCT.Sanity.unitDisk_neg",
+      "PlanarCycleGramRLCT.Sanity.closingTrig_pos",
+      "PlanarCycleGramRLCT.Sanity.oddConst_pos",
+      "PlanarCycleGramRLCT.Sanity.priorMeasure_pos",
+      "PlanarCycleGramRLCT.Sanity.sectionPolytope_pos",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_zeta_meromorphic_pole",
+      "PlanarCycleGramRLCT.Sanity.diskMeasure_pos",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_leading_const",
+      "PlanarCycleGramRLCT.Sanity.angBox_pos",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_poly_expansion",
+      "PlanarCycleGramRLCT.Sanity.unomitIdx_neg",
+      "PlanarCycleGramRLCT.Sanity.sectionVol_pos",
+      "PlanarCycleGramRLCT.Sanity.evenConst_neg",
+      "PlanarCycleGramRLCT.Sanity.liftSection_pos",
+      "PlanarCycleGramRLCT.Sanity.angPot_pos",
+      "PlanarCycleGramRLCT.Sanity.unitVarNormalPDF_pos",
+      "PlanarCycleGramRLCT.Sanity.pathH_neg",
+      "PlanarCycleGramRLCT.Sanity.unitVarNormalPDF_neg",
+      "PlanarCycleGramRLCT.Sanity.angIntLimit_neg",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_rlct_supremum",
+      "PlanarCycleGramRLCT.Sanity.klDiv_neg",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_mellin_gamma_identity",
+      "PlanarCycleGramRLCT.Sanity.rlctVal_pos",
+      "PlanarCycleGramRLCT.Sanity.laplaceZ_pos",
+      "PlanarCycleGramRLCT.Sanity.angPot_neg",
+      "PlanarCycleGramRLCT.Sanity.edgeSum_neg",
+      "PlanarCycleGramRLCT.Sanity.rlctSup_pos",
+      "PlanarCycleGramRLCT.Sanity.liftSection_neg",
+      "PlanarCycleGramRLCT.Sanity.radialSector_neg",
+      "PlanarCycleGramRLCT.Sanity.omitIdx_pos",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_exact_integral_reduction",
+      "PlanarCycleGramRLCT.Sanity.laplaceZ_neg",
+      "PlanarCycleGramRLCT.Sanity.unitVarGaussianKL_pos",
+      "PlanarCycleGramRLCT.Sanity.edgeSum_pos",
+      "PlanarCycleGramRLCT.Sanity.unitDisk_pos",
+      "PlanarCycleGramRLCT.Sanity.evenIntegral_neg",
+      "PlanarCycleGramRLCT.Sanity.witness_lemma_gaussian_kl_identity",
+      "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd"
+    ],
+    "nonvacuous_witnesses": 11,
+    "positive_tests": 30,
+    "negative_tests": 30,
+    "errors": []
+  },
+  "declarations_verified": 126,
+  "axioms_stdout_sha256": "b6f2c7936fa6acdedf162efe60eb6ec260d93cf8516dbced49bd8b9cfc15376b",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PlanarCycleGramRLCT.abs_det_householderEquiv": "∀ {d : Nat} {u : Fin d → Real} (hu : Ne (Finset.univ.sum fun j => instHPow.hPow (u j) 2) 0),   Eq (abs (MonoidHom.instFunLike.coe LinearMap.det (PlanarCycleGramRLCT.householderEquiv hu).toLinearMap)) 1",
+      "PlanarCycleGramRLCT.abs_exp_neg_sub_le": "∀ {A B m : Real},   Real.instLE.le m A →     Real.instLE.le m B →       Real.instLE.le (abs (instHSub.hSub (Real.exp (Real.instNeg.neg A)) (Real.exp (Real.instNeg.neg B))))         (instHMul.hMul (Real.exp (Real.instNeg.neg m)) (abs (instHSub.hSub A B)))",
+      "PlanarCycleGramRLCT.abs_sin_ge_two_div_pi": "∀ {x : Real},   Real.instLE.le (abs x) (instHDiv.hDiv Real.pi 2) →     Real.instLE.le (instHMul.hMul (instHDiv.hDiv 2 Real.pi) (abs x)) (abs (Real.sin x))",
+      "PlanarCycleGramRLCT.abs_sin_sq_sub_sq_le": "∀ (x : Real),   Real.instLE.le (abs (instHSub.hSub (instHPow.hPow (Real.sin x) 2) (instHPow.hPow x 2))) (instHPow.hPow x 4)",
+      "PlanarCycleGramRLCT.abs_sincFun_sq_sub_one_le": "∀ (x : Real),   Real.instLE.le (abs (instHSub.hSub (instHPow.hPow (PlanarCycleGramRLCT.sincFun x) 2) 1)) (instHPow.hPow x 2)",
+      "PlanarCycleGramRLCT.ae_strict_edgeSum_sectionPolytope": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n),       Filter.Eventually         (fun y =>           ∀ (j : Fin (instHSub.hSub n 1)),             Real.instLT.lt               (PlanarCycleGramRLCT.edgeSum (PlanarCycleGramRLCT.liftSection k y) (PlanarCycleGramRLCT.omitIdx k j)) 1)         (MeasureTheory.ae (MeasureTheory.MeasureSpace.pi.volume.restrict (PlanarCycleGramRLCT.sectionPolytope n k)))",
+      "PlanarCycleGramRLCT.angIntLimit_eq": "∀ (d : Nat) (h : Fin d → Real),   Eq (PlanarCycleGramRLCT.angIntLimit d h)     (instHDiv.hDiv (instHPow.hPow Real.pi (instHDiv.hDiv d.cast 2))       (instHAdd.hAdd 1 (Finset.univ.sum fun i => instHPow.hPow (h i) 2)).sqrt)",
+      "PlanarCycleGramRLCT.angInt_box_diff_bound": "∀ {n d : Nat},   Even n →     ∀ {v : Real},       Real.instLT.lt 0 v →         ∀ {h : Fin d → Real},           (∀ (i : Fin d), And (Real.instLE.le 0 (h i)) (Real.instLE.le (h i) 1)) →             Real.instLE.le               (abs                 (MeasureTheory.integral                   (MeasureTheory.MeasureSpace.pi.volume.restrict (PlanarCycleGramRLCT.angBox d v h)) fun w =>                   instHSub.hSub (Real.exp (Real.instNeg.neg (PlanarCycleGramRLCT.angPot n d v h w)))                     (Real.exp                       (instHSub.hSub (Real.instNeg.neg (Finset.univ.sum fun i => instHPow.hPow (w i) 2))                         (instHPow.hPow (Finset.univ.sum fun i => instHMul.hMul (h i) (w i)) 2)))))               (instHMul.hMul                 (instHMul.hMul (instHAdd.hAdd 1 (instHPow.hPow d.cast 2))                   (MeasureTheory.integral MeasureTheory.MeasureSpace.pi.volume fun w =>                     instHMul.hMul (instHPow.hPow (Finset.univ.sum fun i => instHPow.hPow (w i) 2) 2)                       (Real.exp                         (instHMul.hMul (Real.instNeg.neg (instHDiv.hDiv 4 (instHPow.hPow Real.pi 2)))                           (Finset.univ.sum fun i => instHPow.hPow (w i) 2)))))                 (Real.instInv.inv (instHPow.hPow v 2)))",
+      "PlanarCycleGramRLCT.angInt_le_const": "∀ (n d : Nat) {v : Real},   Real.instLT.lt 0 v →     ∀ (h : Fin d → Real),       Real.instLE.le (PlanarCycleGramRLCT.angInt n d v h)         (instHPow.hPow (instHDiv.hDiv Real.pi (instHDiv.hDiv 4 (instHPow.hPow Real.pi 2))).sqrt d)",
+      "PlanarCycleGramRLCT.angInt_nonneg": "∀ (n d : Nat) (v : Real) (h : Fin d → Real), Real.instLE.le 0 (PlanarCycleGramRLCT.angInt n d v h)",
+      "PlanarCycleGramRLCT.angInt_tail_bound": "∀ {d : Nat} {v : Real},   Real.instLT.lt 0 v →     ∀ {h : Fin d → Real},       (∀ (i : Fin d), And (Real.instLE.le 0 (h i)) (Real.instLE.le (h i) 1)) →         Real.instLE.le           (abs             (MeasureTheory.integral               (MeasureTheory.MeasureSpace.pi.volume.restrict (Set.instCompl.compl (PlanarCycleGramRLCT.angBox d v h)))               fun w =>               Real.exp                 (instHSub.hSub (Real.instNeg.neg (Finset.univ.sum fun i => instHPow.hPow (w i) 2))                   (instHPow.hPow (Finset.univ.sum fun i => instHMul.hMul (h i) (w i)) 2))))           (instHMul.hMul             (instHMul.hMul (instHDiv.hDiv 4 (instHPow.hPow Real.pi 2))               (MeasureTheory.integral MeasureTheory.MeasureSpace.pi.volume fun w =>                 instHMul.hMul (Finset.univ.sum fun i => instHPow.hPow (w i) 2)                   (Real.exp (instHMul.hMul (-1) (Finset.univ.sum fun i => instHPow.hPow (w i) 2)))))             (Real.instInv.inv (instHPow.hPow v 2)))",
+      "PlanarCycleGramRLCT.angPot_ge_path_bound": "∀ (n d : Nat) {v : Real},   Real.instLT.lt 0 v →     ∀ (h w : Fin d → Real),       Set.instMembership.mem (PlanarCycleGramRLCT.angBox d v h) w →         Real.instLE.le           (instHMul.hMul (instHDiv.hDiv 4 (instHPow.hPow Real.pi 2)) (Finset.univ.sum fun i => instHPow.hPow (w i) 2))           (PlanarCycleGramRLCT.angPot n d v h w)",
+      "PlanarCycleGramRLCT.angPot_odd_ge": "∀ {n d : Nat},   Odd n →     instLENat.le 1 d →       ∀ {v : Real},         Real.instLT.lt 0 v →           ∀ {h : Fin d → Real},             (∀ (i : Fin d), And (Real.instLE.le 0 (h i)) (Real.instLE.le (h i) 1)) →               ∀ {w : Fin d → Real},                 Set.instMembership.mem (PlanarCycleGramRLCT.angBox d v h) w →                   Real.instLE.le                     (instHAdd.hAdd                       (instHMul.hMul (instHDiv.hDiv 2 (instHPow.hPow Real.pi 2))                         (Finset.univ.sum fun i => instHPow.hPow (w i) 2))                       (instHMul.hMul (instHDiv.hDiv 1 (instHMul.hMul 8 d.cast)) (instHPow.hPow v 2)))                     (PlanarCycleGramRLCT.angPot n d v h w)",
+      "PlanarCycleGramRLCT.angleMeasure_univ": "Eq (MeasureTheory.Measure.instFunLike.coe PlanarCycleGramRLCT.angleMeasure Set.univ) 2",
+      "PlanarCycleGramRLCT.boxMeas_eq_volume_restrict": "∀ (I : Set Real) (m : Nat),   Eq (PlanarCycleGramRLCT.boxMeas I m) (MeasureTheory.MeasureSpace.pi.volume.restrict (Set.univ.pi fun x => I))",
+      "PlanarCycleGramRLCT.boxMeas_mono": "∀ {I1 I2 : Set Real},   Set.instLE.le I1 I2 →     ∀ (m : Nat),       MeasureTheory.Measure.instPartialOrder.le (PlanarCycleGramRLCT.boxMeas I1 m) (PlanarCycleGramRLCT.boxMeas I2 m)",
+      "PlanarCycleGramRLCT.continuous_liftSection": "∀ {n : Nat} (k i : Fin n), Continuous fun y => PlanarCycleGramRLCT.liftSection k y i",
+      "PlanarCycleGramRLCT.cos_sq_closing_eq_closingTrig": "∀ {n : Nat},   instLENat.le 1 n →     ∀ (S : Real),       Eq         (instHPow.hPow           (Real.cos             (instHSub.hSub (instHMul.hMul (Real.instNeg.neg (instHSub.hSub n 1).cast) (instHDiv.hDiv Real.pi 2)) S))           2)         (PlanarCycleGramRLCT.closingTrig n S)",
+      "PlanarCycleGramRLCT.cube_subset_sectionPolytope": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n),       Set.instLE.le         (Set.univ.pi fun j =>           Set.Icc (instHSub.hSub (PlanarCycleGramRLCT.sectionCenter n k j) (1 / 8))             (instHAdd.hAdd (PlanarCycleGramRLCT.sectionCenter n k j) (1 / 8)))         (PlanarCycleGramRLCT.sectionPolytope n k)",
+      "PlanarCycleGramRLCT.cycNext_cyclePathEquiv_castSucc": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n) (j : Fin (instHSub.hSub n 1)),   Eq (PlanarCycleGramRLCT.cycNext (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.cyclePathEquiv k) ⟨j.val, ⋯⟩))     (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.cyclePathEquiv k) ⟨instHAdd.hAdd j.val 1, ⋯⟩)",
+      "PlanarCycleGramRLCT.cycNext_cyclePathEquiv_last": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n),   Eq     (PlanarCycleGramRLCT.cycNext       (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.cyclePathEquiv k) ⟨instHSub.hSub n 1, ⋯⟩))     (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.cyclePathEquiv k) ⟨0, ⋯⟩)",
+      "PlanarCycleGramRLCT.cycNext_injective": "∀ {n : Nat}, Function.Injective PlanarCycleGramRLCT.cycNext",
+      "PlanarCycleGramRLCT.cycNext_ne_self": "∀ {n : Nat}, instLENat.le 2 n → ∀ (k : Fin n), Ne k (PlanarCycleGramRLCT.cycNext k)",
+      "PlanarCycleGramRLCT.cyclePathEquiv_last": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n),   Eq (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.cyclePathEquiv k) ⟨instHSub.hSub n 1, ⋯⟩) k",
+      "PlanarCycleGramRLCT.dot2_sq_le_one": "∀ {u v : Prod Real Real},   Set.instMembership.mem PlanarCycleGramRLCT.unitDisk u →     Set.instMembership.mem PlanarCycleGramRLCT.unitDisk v →       Real.instLE.le (instHPow.hPow (PlanarCycleGramRLCT.dot2 u v) 2) 1",
+      "PlanarCycleGramRLCT.edgeSum_sectionCenter_lt_one": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {k i : Fin n},       Ne i k →         Real.instLT.lt           (PlanarCycleGramRLCT.edgeSum (PlanarCycleGramRLCT.liftSection k (PlanarCycleGramRLCT.sectionCenter n k)) i) 1",
+      "PlanarCycleGramRLCT.edgeSum_sector_ge_avg": "∀ {n : Nat},   instLENat.le 1 n →     ∀ (k : Fin n) {q : Fin n → Real},       Set.instMembership.mem (PlanarCycleGramRLCT.radialSector n k) q →         Real.instLE.le (instHMul.hMul (instHDiv.hDiv 2 n.cast) (Finset.univ.sum fun i => q i))           (PlanarCycleGramRLCT.edgeSum q k)",
+      "PlanarCycleGramRLCT.evenIntegral_pos": "∀ {n : Nat}, instLENat.le 3 n → Real.instLT.lt 0 (PlanarCycleGramRLCT.evenIntegral n)",
+      "PlanarCycleGramRLCT.exists_polytope_triangulation": "∀ (m : Nat) {N : Nat} (A : Fin N → Fin m → Real) (b : Fin N → Real),   (Exists fun R =>       ∀ (x : Fin m → Real),         Set.instMembership.mem (PlanarCycleGramRLCT.polySet A b) x → ∀ (r : Fin m), Real.instLE.le (abs (x r)) R) →     (Exists fun x0 => ∀ (i : Fin N), Real.instLT.lt (PlanarCycleGramRLCT.linDot (A i) x0) (b i)) →       Exists fun L =>         Exists fun Hbad =>           And             (∀ (v : Fin (instHAdd.hAdd m 1) → Fin m → Real),               List.instMembership.mem L v →                 ∀ (j : Fin (instHAdd.hAdd m 1)), Set.instMembership.mem (PlanarCycleGramRLCT.polySet A b) (v j))             (And               (∀ (v : Fin (instHAdd.hAdd m 1) → Fin m → Real),                 List.instMembership.mem L v → Ne (PlanarCycleGramRLCT.simplexEdgeMat v).det 0)               (And                 (∀ (p q : Fin L.length),                   Ne p q →                     Disjoint (PlanarCycleGramRLCT.simplexOpen (L.get p)) (PlanarCycleGramRLCT.simplexOpen (L.get q)))                 (And (∀ (h : Prod (Fin m → Real) Real), List.instMembership.mem Hbad h → Ne h.fst 0)                   (Set.instLE.le                     (Set.instSDiff.sdiff (PlanarCycleGramRLCT.polySet A b)                       (Set.iUnion fun v => Set.iUnion fun h => PlanarCycleGramRLCT.simplexSet v))                     (Set.iUnion fun h =>                       Set.iUnion fun h_1 => Set.ofPred fun x => Eq (PlanarCycleGramRLCT.linDot h.fst x) h.snd)))))",
+      "PlanarCycleGramRLCT.exists_sector_cone_triangulation": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n),       Exists fun Z =>         And           (∀ (z : Fin n → Fin n → Real),             List.instMembership.mem Z z →               ∀ (l : Fin n),                 And (∀ (i : Fin n), Real.instLE.le 0 (z l i))                   (And (Eq (PlanarCycleGramRLCT.edgeSum (z l) k) 1)                     (∀ (i : Fin n), Real.instLE.le (PlanarCycleGramRLCT.edgeSum (z l) i) 1)))           (And (∀ (z : Fin n → Fin n → Real), List.instMembership.mem Z z → Ne (PlanarCycleGramRLCT.coneMat z).det 0)             (And               (∀ (z : Fin n → Fin n → Real),                 List.instMembership.mem Z z →                   Set.instLE.le (PlanarCycleGramRLCT.coneSet z) (PlanarCycleGramRLCT.radialSector n k))               (And                 (Eq                   (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume                     (Set.instSDiff.sdiff (PlanarCycleGramRLCT.radialSector n k)                       (Set.iUnion fun z => Set.iUnion fun h => PlanarCycleGramRLCT.coneSet z)))                   0)                 (∀ (p q : Fin Z.length),                   Ne p q →                     Eq                       (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume                         (Set.instInter.inter (PlanarCycleGramRLCT.coneSet (Z.get p))                           (PlanarCycleGramRLCT.coneSet (Z.get q))))                       0))))",
+      "PlanarCycleGramRLCT.exists_strict_edgeSum_of_det_ne_zero": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n) {z : Fin n → Fin n → Real},       Ne (PlanarCycleGramRLCT.coneMat z).det 0 →         (∀ (l : Fin n), Eq (PlanarCycleGramRLCT.edgeSum (z l) k) 1) →           (∀ (l i : Fin n), Real.instLE.le (PlanarCycleGramRLCT.edgeSum (z l) i) 1) →             ∀ {i : Fin n}, Ne i k → Exists fun l => Real.instLT.lt (PlanarCycleGramRLCT.edgeSum (z l) i) 1",
+      "PlanarCycleGramRLCT.exp_mul_exp_neg_exp_le": "∀ {c : Real},   Real.instLT.lt 0 c →     ∀ (m : Real),       Real.instLE.le         (instHMul.hMul (Real.exp m) (Real.exp (instHMul.hMul (Real.instNeg.neg c) (Real.exp (instHMul.hMul 2 m)))))         (instHMul.hMul (Real.instMax.max 1 (instHDiv.hDiv 2 (instHPow.hPow c 2))) (Real.exp (Real.instNeg.neg (abs m))))",
+      "PlanarCycleGramRLCT.exp_neg_edgeSum_div_sqrt_pathH": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n) (q : Fin n → Real),       Eq         (instHDiv.hDiv (Real.exp (Real.instNeg.neg (PlanarCycleGramRLCT.edgeSum q k)))           (instHAdd.hAdd 1 (Finset.univ.sum fun j => instHPow.hPow (PlanarCycleGramRLCT.pathH k q j) 2)).sqrt)         (Real.instInv.inv (Finset.univ.sum fun i => Real.exp (instHMul.hMul 2 (PlanarCycleGramRLCT.edgeSum q i))).sqrt)",
+      "PlanarCycleGramRLCT.fixed_q_angle_integral": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n) {t : Real},       Real.instLT.lt 0 t →         ∀ (q : Fin n → Real),           have L := instHMul.hMul (1 / 2) (Real.log (instHDiv.hDiv t (instHMul.hMul 2 n.cast)));           Eq             (MeasureTheory.integral (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg Real.pi) Real.pi) n)               fun θ =>               Real.exp                 (instHMul.hMul (Real.instNeg.neg t)                   (PlanarCycleGramRLCT.klDiv fun i => PlanarCycleGramRLCT.logPolar { fst := q i, snd := θ i })))             (instHMul.hMul               (instHMul.hMul (instHMul.hMul (instHPow.hPow 2 n) Real.pi)                 (Real.exp                   (instHSub.hSub                     (instHSub.hSub (instHMul.hMul 2 (Finset.univ.sum fun i => q i)) (PlanarCycleGramRLCT.edgeSum q k))                     (instHMul.hMul (instHSub.hSub n.cast 1) L))))               (PlanarCycleGramRLCT.angInt n (instHSub.hSub n 1)                 (Real.exp (instHSub.hSub L (PlanarCycleGramRLCT.edgeSum q k))) (PlanarCycleGramRLCT.pathH k q)))",
+      "PlanarCycleGramRLCT.fixed_q_angle_to_delta": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k : Fin n) {t : Real},       Real.instLT.lt 0 t →         ∀ (q : Fin n → Real),           have L := instHMul.hMul (1 / 2) (Real.log (instHDiv.hDiv t (instHMul.hMul 2 n.cast)));           Eq             (MeasureTheory.integral (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg Real.pi) Real.pi) n)               fun θ =>               Real.exp                 (instHMul.hMul (Real.instNeg.neg t)                   (PlanarCycleGramRLCT.klDiv fun i => PlanarCycleGramRLCT.logPolar { fst := q i, snd := θ i })))             (instHMul.hMul (instHMul.hMul (instHPow.hPow 2 n) Real.pi)               (MeasureTheory.integral                 (PlanarCycleGramRLCT.boxMeas                   (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2)) (instHSub.hSub n 1))                 fun δ =>                 Real.exp                   (Real.instNeg.neg                     (instHAdd.hAdd                       (Finset.univ.sum fun j =>                         instHMul.hMul                           (Real.exp                             (instHMul.hMul 2                               (instHSub.hSub L (PlanarCycleGramRLCT.edgeSum q (PlanarCycleGramRLCT.omitIdx k j)))))                           (instHPow.hPow (Real.sin (δ j)) 2))                       (instHMul.hMul (Real.exp (instHMul.hMul 2 (instHSub.hSub L (PlanarCycleGramRLCT.edgeSum q k))))                         (PlanarCycleGramRLCT.closingTrig n (Finset.univ.sum fun j => δ j)))))))",
+      "PlanarCycleGramRLCT.householderMap_involutive": "∀ {d : Nat} {u : Fin d → Real},   Ne (Finset.univ.sum fun j => instHPow.hPow (u j) 2) 0 →     ∀ (w : Fin d → Real),       Eq         (LinearMap.instFunLike.coe (PlanarCycleGramRLCT.householderMap u)           (LinearMap.instFunLike.coe (PlanarCycleGramRLCT.householderMap u) w))         w",
+      "PlanarCycleGramRLCT.householderMap_preserves_sum_sq": "∀ {d : Nat} {u : Fin d → Real},   Ne (Finset.univ.sum fun j => instHPow.hPow (u j) 2) 0 →     ∀ (w : Fin d → Real),       Eq         (Finset.univ.sum fun i =>           instHPow.hPow (LinearMap.instFunLike.coe (PlanarCycleGramRLCT.householderMap u) w i) 2)         (Finset.univ.sum fun i => instHPow.hPow (w i) 2)",
+      "PlanarCycleGramRLCT.householderMap_symm_dot": "∀ {d : Nat} (u a b : Fin d → Real),   Eq     (Finset.univ.sum fun i =>       instHMul.hMul (a i) (LinearMap.instFunLike.coe (PlanarCycleGramRLCT.householderMap u) b i))     (Finset.univ.sum fun i =>       instHMul.hMul (LinearMap.instFunLike.coe (PlanarCycleGramRLCT.householderMap u) a i) (b i))",
+      "PlanarCycleGramRLCT.iUnion_radialSector": "∀ {n : Nat},   instLENat.le 1 n →     Eq (Set.iUnion fun k => PlanarCycleGramRLCT.radialSector n k)       (Set.ofPred fun q => ∀ (i : Fin n), Real.instLE.le 0 (q i))",
+      "PlanarCycleGramRLCT.integrableOn_evenIntegrand": "∀ {n : Nat},   instLENat.le 3 n →     MeasureTheory.IntegrableOn       (fun q =>         Real.instInv.inv (Finset.univ.sum fun i => Real.exp (instHMul.hMul 2 (PlanarCycleGramRLCT.edgeSum q i))).sqrt)       (Set.ofPred fun q => ∀ (i : Fin n), Real.instLE.le 0 (q i)) MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrableOn_exp_neg_angPot": "∀ (n d : Nat) {v : Real},   Real.instLT.lt 0 v →     ∀ (h : Fin d → Real),       MeasureTheory.IntegrableOn (fun w => Real.exp (Real.instNeg.neg (PlanarCycleGramRLCT.angPot n d v h w)))         (PlanarCycleGramRLCT.angBox d v h) MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrableOn_exp_neg_mul_Ioi_pos": "∀ {a : Real},   Real.instLT.lt 0 a →     MeasureTheory.IntegrableOn (fun q => Real.exp (instHMul.hMul (Real.instNeg.neg a) q)) (Set.Ioi 0)       Real.measureSpace.volume",
+      "PlanarCycleGramRLCT.integrableOn_exp_neg_mul_edgeSum_sector": "∀ {n : Nat},   instLENat.le 1 n →     ∀ (k : Fin n) {β : Real},       Real.instLT.lt 0 β →         MeasureTheory.IntegrableOn           (fun q => Real.exp (instHMul.hMul (Real.instNeg.neg β) (PlanarCycleGramRLCT.edgeSum q k)))           (PlanarCycleGramRLCT.radialSector n k) MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrableOn_exp_neg_mul_edgeSum_sector_s4": "∀ {n : Nat},   instLENat.le 1 n →     ∀ (k : Fin n) {c : Real},       Real.instLT.lt 0 c →         MeasureTheory.IntegrableOn           (fun q => Real.exp (instHMul.hMul (Real.instNeg.neg c) (PlanarCycleGramRLCT.edgeSum q k)))           (PlanarCycleGramRLCT.radialSector n k) MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrableOn_exp_neg_mul_sum_nonneg": "∀ (m : Nat) {α : Real},   Real.instLT.lt 0 α →     MeasureTheory.IntegrableOn (fun q => Real.exp (instHMul.hMul (Real.instNeg.neg α) (Finset.univ.sum fun i => q i)))       (Set.ofPred fun q => ∀ (i : Fin m), Real.instLE.le 0 (q i)) MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrable_angIntLimit": "∀ (d : Nat) (h : Fin d → Real),   MeasureTheory.Integrable     (fun w =>       Real.exp         (instHSub.hSub (Real.instNeg.neg (Finset.univ.sum fun i => instHPow.hPow (w i) 2))           (instHPow.hPow (Finset.univ.sum fun i => instHMul.hMul (h i) (w i)) 2)))     MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrable_exp_neg_mul_abs": "∀ {a : Real},   Real.instLT.lt 0 a →     MeasureTheory.Integrable (fun m => Real.exp (instHMul.hMul (Real.instNeg.neg a) (abs m))) Real.measureSpace.volume",
+      "PlanarCycleGramRLCT.integrable_mul_exp_neg_half_sq": "MeasureTheory.Integrable   (fun y => instHMul.hMul y (Real.exp (instHMul.hMul (Real.instNeg.neg (1 / 2)) (instHPow.hPow y 2))))   Real.measureSpace.volume",
+      "PlanarCycleGramRLCT.integrable_pi_exp_neg_mul_sum_sq": "∀ (d : Nat) {a : Real},   Real.instLT.lt 0 a →     MeasureTheory.Integrable       (fun w => Real.exp (instHMul.hMul (Real.instNeg.neg a) (Finset.univ.sum fun i => instHPow.hPow (w i) 2)))       MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrable_pi_prod_fin": "∀ (d : Nat) (f : Fin d → Real → Real),   (∀ (i : Fin d), MeasureTheory.Integrable (f i) Real.measureSpace.volume) →     MeasureTheory.Integrable (fun w => Finset.univ.prod fun i => f i (w i)) MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrable_pi_sum_sq_mul_exp": "∀ (d : Nat) {a : Real},   Real.instLT.lt 0 a →     MeasureTheory.Integrable       (fun w =>         instHMul.hMul (Finset.univ.sum fun i => instHPow.hPow (w i) 2)           (Real.exp (instHMul.hMul (Real.instNeg.neg a) (Finset.univ.sum fun i => instHPow.hPow (w i) 2))))       MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integrable_pi_sum_sq_sq_mul_exp": "∀ (d : Nat) {a : Real},   Real.instLT.lt 0 a →     MeasureTheory.Integrable       (fun w =>         instHMul.hMul (instHPow.hPow (Finset.univ.sum fun i => instHPow.hPow (w i) 2) 2)           (Real.exp (instHMul.hMul (Real.instNeg.neg a) (Finset.univ.sum fun i => instHPow.hPow (w i) 2))))       MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.integral_Ioo_neg_half_pi_add_of_periodic": "∀ {g : Real → Real},   Function.Periodic g Real.pi →     ∀ (c : Real),       Eq         (MeasureTheory.integral           (Real.measureSpace.volume.restrict             (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2)))           fun x => g (instHAdd.hAdd x c))         (MeasureTheory.integral           (Real.measureSpace.volume.restrict             (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2)))           fun x => g x)",
+      "PlanarCycleGramRLCT.integral_Ioo_neg_pi_pi_of_periodic": "∀ {g : Real → Real},   Function.Periodic g Real.pi →     IntervalIntegrable g Real.measureSpace.volume (Real.instNeg.neg Real.pi) Real.pi →       Eq         (MeasureTheory.integral (Real.measureSpace.volume.restrict (Set.Ioo (Real.instNeg.neg Real.pi) Real.pi))           fun x => g x)         (instHMul.hMul 2           (MeasureTheory.integral             (Real.measureSpace.volume.restrict               (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2)))             fun x => g x))",
+      "PlanarCycleGramRLCT.integral_boxMeas_neg_pi_pi_eq": "∀ (m : Nat) (G : (Fin m → Real) → Real),   MeasureTheory.Integrable G (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg Real.pi) Real.pi) m) →     (∀ (i : Fin m) (θ : Fin m → Real), Eq (G (Function.update θ i (instHAdd.hAdd (θ i) Real.pi))) (G θ)) →       Eq         (MeasureTheory.integral (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg Real.pi) Real.pi) m) fun θ =>           G θ)         (instHMul.hMul (instHPow.hPow 2 m)           (MeasureTheory.integral             (PlanarCycleGramRLCT.boxMeas               (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2)) m)             fun θ => G θ))",
+      "PlanarCycleGramRLCT.integral_boxMeas_scale": "∀ (d : Nat) (a : Real),   Real.instLT.lt 0 a →     ∀ (s : Fin d → Real),       (∀ (j : Fin d), Real.instLT.lt 0 (s j)) →         ∀ (G : (Fin d → Real) → Real),           MeasureTheory.Integrable G (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg a) a) d) →             Eq (MeasureTheory.integral (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg a) a) d) fun δ => G δ)               (instHMul.hMul (Finset.univ.prod fun j => s j)                 (MeasureTheory.integral                   (MeasureTheory.MeasureSpace.pi.volume.restrict                     (Set.ofPred fun w => ∀ (j : Fin d), Real.instLE.le (abs (instHMul.hMul (s j) (w j))) a))                   fun w => G fun j => instHMul.hMul (s j) (w j)))",
+      "PlanarCycleGramRLCT.integral_comp_smul_fin": "∀ {m : Nat} {p : Real},   Real.instLT.lt 0 p →     ∀ (g : (Fin m → Real) → Real),       Eq (MeasureTheory.integral MeasureTheory.MeasureSpace.pi.volume fun x => g x)         (instHMul.hMul (instHPow.hPow p m)           (MeasureTheory.integral MeasureTheory.MeasureSpace.pi.volume fun y => g (instHSMul.hSMul p y)))",
+      "PlanarCycleGramRLCT.integral_exp_mul_exp_neg_exp_two": "Eq   (MeasureTheory.integral Real.measureSpace.volume fun m =>     instHMul.hMul (Real.exp m) (Real.exp (Real.instNeg.neg (Real.exp (instHMul.hMul 2 m)))))   (instHDiv.hDiv Real.pi.sqrt 2)",
+      "PlanarCycleGramRLCT.integral_exp_neg_mul_Ioi_pos": "∀ {a : Real},   Real.instLT.lt 0 a →     Eq       (MeasureTheory.integral (Real.measureSpace.volume.restrict (Set.Ioi 0)) fun q =>         Real.exp (instHMul.hMul (Real.instNeg.neg a) q))       (Real.instInv.inv a)",
+      "PlanarCycleGramRLCT.integral_path_shear": "∀ (m : Nat) (a : Fin m → Real) (a_close shift : Real),   (∀ (j : Fin m), Real.instLE.le 0 (a j)) →     Real.instLE.le 0 a_close →       Eq         (MeasureTheory.integral           (PlanarCycleGramRLCT.boxMeas (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2))             (instHAdd.hAdd m 1))           fun φ =>           Real.exp             (Real.instNeg.neg               (instHAdd.hAdd                 (Finset.univ.sum fun j =>                   instHMul.hMul (a j) (instHPow.hPow (Real.cos (instHSub.hSub (φ j.succ) (φ j.castSucc))) 2))                 (instHMul.hMul a_close                   (instHPow.hPow (Real.cos (instHAdd.hAdd (instHSub.hSub (φ 0) (φ (Fin.last m))) shift)) 2)))))         (instHMul.hMul Real.pi           (MeasureTheory.integral             (PlanarCycleGramRLCT.boxMeas               (Set.Ioo (instHDiv.hDiv (Real.instNeg.neg Real.pi) 2) (instHDiv.hDiv Real.pi 2)) m)             fun δ =>             Real.exp               (Real.instNeg.neg                 (instHAdd.hAdd (Finset.univ.sum fun j => instHMul.hMul (a j) (instHPow.hPow (Real.sin (δ j)) 2))                   (instHMul.hMul a_close                     (instHPow.hPow                       (Real.cos                         (instHAdd.hAdd                           (instHSub.hSub (instHMul.hMul (Real.instNeg.neg m.cast) (instHDiv.hDiv Real.pi 2))                             (Finset.univ.sum fun j => δ j))                           shift))                       2))))))",
+      "PlanarCycleGramRLCT.integral_pi_exp_neg_mul_sum_sq": "∀ (d : Nat) {a : Real},   Real.instLT.lt 0 a →     Eq       (MeasureTheory.integral MeasureTheory.MeasureSpace.pi.volume fun w =>         Real.exp (instHMul.hMul (Real.instNeg.neg a) (Finset.univ.sum fun i => instHPow.hPow (w i) 2)))       (instHPow.hPow (instHDiv.hDiv Real.pi a).sqrt d)",
+      "PlanarCycleGramRLCT.integral_pi_prod_fin": "∀ (d : Nat) (f : Fin d → Real → Real),   Eq (MeasureTheory.integral MeasureTheory.MeasureSpace.pi.volume fun w => Finset.univ.prod fun i => f i (w i))     (Finset.univ.prod fun i => MeasureTheory.integral Real.measureSpace.volume fun x => f i x)",
+      "PlanarCycleGramRLCT.integral_radialSector_eq_cone": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (k : Fin n) {Φ : (Fin n → Real) → Real},       MeasureTheory.IntegrableOn Φ (PlanarCycleGramRLCT.radialSector n k) MeasureTheory.MeasureSpace.pi.volume →         Eq           (MeasureTheory.integral (MeasureTheory.MeasureSpace.pi.volume.restrict (PlanarCycleGramRLCT.radialSector n k))             fun q => Φ q)           (MeasureTheory.integral (Real.measureSpace.volume.restrict (Set.Ioi 0)) fun p =>             instHMul.hMul (instHPow.hPow p (instHSub.hSub n 1))               (MeasureTheory.integral                 (MeasureTheory.MeasureSpace.pi.volume.restrict (PlanarCycleGramRLCT.sectionPolytope n k)) fun y =>                 Φ (instHSMul.hSMul p (PlanarCycleGramRLCT.liftSection k y))))",
+      "PlanarCycleGramRLCT.isClosed_sectionPolytope": "∀ (n : Nat) (k : Fin n), IsClosed (PlanarCycleGramRLCT.sectionPolytope n k)",
+      "PlanarCycleGramRLCT.klDiv_le_half": "∀ {n : Nat},   instLENat.le 1 n →     ∀ {u : Fin n → Prod Real Real},       (∀ (i : Fin n), Set.instMembership.mem PlanarCycleGramRLCT.unitDisk (u i)) →         Real.instLE.le (PlanarCycleGramRLCT.klDiv u) (1 / 2)",
+      "PlanarCycleGramRLCT.klDiv_nonneg": "∀ {n : Nat} (u : Fin n → Prod Real Real), Real.instLE.le 0 (PlanarCycleGramRLCT.klDiv u)",
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "∀ {n : Nat},   instLENat.le 1 n →     ∀ (u : Fin n → Prod Real Real),       Eq         (instHMul.hMul (instHDiv.hDiv 1 n.cast)           (Finset.univ.sum fun i =>             PlanarCycleGramRLCT.unitVarGaussianKL (PlanarCycleGramRLCT.dot2 (u i) (u (PlanarCycleGramRLCT.cycNext i)))))         (PlanarCycleGramRLCT.klDiv u)",
+      "PlanarCycleGramRLCT.liftSection_apply_cycNext": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n) (y : Fin (instHSub.hSub n 1) → Real),   Eq (PlanarCycleGramRLCT.liftSection k y (PlanarCycleGramRLCT.cycNext k))     (instHSub.hSub 1 (y (PlanarCycleGramRLCT.unomitIdx (PlanarCycleGramRLCT.cycNext k) k ⋯)))",
+      "PlanarCycleGramRLCT.liftSection_apply_omitIdx": "∀ {n : Nat} (k : Fin n) (y : Fin (instHSub.hSub n 1) → Real) (j : Fin (instHSub.hSub n 1)),   Eq (PlanarCycleGramRLCT.liftSection k y (PlanarCycleGramRLCT.omitIdx (PlanarCycleGramRLCT.cycNext k) j)) (y j)",
+      "PlanarCycleGramRLCT.liftSection_edgeSum_self": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (k : Fin n) (y : Fin (instHSub.hSub n 1) → Real),       Eq (PlanarCycleGramRLCT.edgeSum (PlanarCycleGramRLCT.liftSection k y) k) 1",
+      "PlanarCycleGramRLCT.liftSection_sectionCenter": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (k i : Fin n),       Eq (PlanarCycleGramRLCT.liftSection k (PlanarCycleGramRLCT.sectionCenter n k) i)         (ite (Or (Eq i k) (Eq i (PlanarCycleGramRLCT.cycNext k))) (1 / 2) (1 / 4))",
+      "PlanarCycleGramRLCT.logRadialMeasure_univ": "Eq (MeasureTheory.Measure.instFunLike.coe PlanarCycleGramRLCT.logRadialMeasure Set.univ) (ENNReal.ofReal (1 / 2))",
+      "PlanarCycleGramRLCT.map_logPolar_eq_diskMeasure": "Eq (MeasureTheory.Measure.map PlanarCycleGramRLCT.logPolar PlanarCycleGramRLCT.rawLogPolarMeasure)   PlanarCycleGramRLCT.diskMeasure",
+      "PlanarCycleGramRLCT.measurableSet_angBox": "∀ (d : Nat) (v : Real) (h : Fin d → Real), MeasurableSet (PlanarCycleGramRLCT.angBox d v h)",
+      "PlanarCycleGramRLCT.measurableSet_radialSector": "∀ (n : Nat) (k : Fin n), MeasurableSet (PlanarCycleGramRLCT.radialSector n k)",
+      "PlanarCycleGramRLCT.measurableSet_sectionPolytope": "∀ (n : Nat) (k : Fin n), MeasurableSet (PlanarCycleGramRLCT.sectionPolytope n k)",
+      "PlanarCycleGramRLCT.measurable_angInt": "∀ (n d : Nat), Measurable fun p => PlanarCycleGramRLCT.angInt n d p.fst p.snd",
+      "PlanarCycleGramRLCT.measurable_angPot": "∀ (n d : Nat) (v : Real) (h : Fin d → Real), Measurable fun w => PlanarCycleGramRLCT.angPot n d v h w",
+      "PlanarCycleGramRLCT.measurable_closingTrig": "∀ (n : Nat), Measurable (PlanarCycleGramRLCT.closingTrig n)",
+      "PlanarCycleGramRLCT.measurable_sincFun": "Measurable PlanarCycleGramRLCT.sincFun",
+      "PlanarCycleGramRLCT.measurePreserving_arrowProdEquivProdArrow_pi": "∀ {α : Type u_1} {β : Type u_2} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β] (μ : MeasureTheory.Measure α)   (ν : MeasureTheory.Measure β) [MeasureTheory.IsFiniteMeasure μ] [MeasureTheory.IsFiniteMeasure ν] (m : Nat),   MeasureTheory.MeasurePreserving (EquivLike.toFunLike.coe (MeasurableEquiv.arrowProdEquivProdArrow α β (Fin m)))     (MeasureTheory.Measure.pi fun x => μ.prod ν)     ((MeasureTheory.Measure.pi fun x => μ).prod (MeasureTheory.Measure.pi fun x => ν))",
+      "PlanarCycleGramRLCT.measure_pi_fin_zero_eq": "∀ (μ ν : MeasureTheory.Measure Real) [MeasureTheory.SigmaFinite μ] [MeasureTheory.SigmaFinite ν],   Eq (MeasureTheory.Measure.pi fun x => μ) (MeasureTheory.Measure.pi fun x => ν)",
+      "PlanarCycleGramRLCT.min_one_rpow_neg_two_le_neg_half": "∀ {v : Real},   Real.instLT.lt 0 v →     Real.instLE.le (Real.instMin.min 1 (instHPow.hPow v (-2))) (instHPow.hPow v (Real.instNeg.neg (1 / 2)))",
+      "PlanarCycleGramRLCT.oddConst_pos": "∀ {n : Nat}, instLENat.le 3 n → Real.instLT.lt 0 (PlanarCycleGramRLCT.oddConst n)",
+      "PlanarCycleGramRLCT.oddG_abs_le_exp_neg_abs": "∀ {n : Nat},   instLENat.le 3 n →     Odd n →       Exists fun C =>         And (Real.instLT.lt 0 C)           (∀ (m : Real) (h : Fin (instHSub.hSub n 1) → Real),             (∀ (j : Fin (instHSub.hSub n 1)), And (Real.instLE.le 0 (h j)) (Real.instLE.le (h j) 1)) →               Real.instLE.le (abs (PlanarCycleGramRLCT.oddG n m h))                 (instHMul.hMul C (Real.exp (Real.instNeg.neg (abs m)))))",
+      "PlanarCycleGramRLCT.oddG_nonneg": "∀ (n : Nat) (m : Real) (h : Fin (instHSub.hSub n 1) → Real), Real.instLE.le 0 (PlanarCycleGramRLCT.oddG n m h)",
+      "PlanarCycleGramRLCT.oddG_update_zero_sub_le": "∀ {n : Nat},   instLENat.le 3 n →     Odd n →       Exists fun C =>         And (Real.instLT.lt 0 C)           (∀ (m : Real) (h : Fin (instHSub.hSub n 1) → Real) (j : Fin (instHSub.hSub n 1)),             (∀ (i : Fin (instHSub.hSub n 1)), And (Real.instLE.le 0 (h i)) (Real.instLE.le (h i) 1)) →               Real.instLE.le                 (abs                   (instHSub.hSub (PlanarCycleGramRLCT.oddG n m h)                     (PlanarCycleGramRLCT.oddG n m (Function.update h j 0))))                 (instHMul.hMul (instHMul.hMul C (Real.exp (instHDiv.hDiv (Real.instNeg.neg (abs m)) 2))) (h j).sqrt))",
+      "PlanarCycleGramRLCT.omitIdx_ne": "∀ {n : Nat} (k : Fin n) (j : Fin (instHSub.hSub n 1)), Ne (PlanarCycleGramRLCT.omitIdx k j) k",
+      "PlanarCycleGramRLCT.omitIdx_pathToOmitEquiv": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n) (j : Fin (instHSub.hSub n 1)),   Eq (PlanarCycleGramRLCT.omitIdx k (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.pathToOmitEquiv hn k) j))     (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.cyclePathEquiv k) ⟨j.val, ⋯⟩)",
+      "PlanarCycleGramRLCT.omitIdx_unomitIdx": "∀ {n : Nat} (k : Fin n) {i : Fin n} (hi : Ne i k),   Eq (PlanarCycleGramRLCT.omitIdx k (PlanarCycleGramRLCT.unomitIdx k i hi)) i",
+      "PlanarCycleGramRLCT.one_add_pow_le_exp_half": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {u : Real},       Real.instLE.le 0 u →         Real.instLE.le (instHPow.hPow (instHAdd.hAdd 1 u) d)           (instHMul.hMul (instHPow.hPow (instHMul.hMul 2 d.cast) d) (Real.exp (instHDiv.hDiv u 2)))",
+      "PlanarCycleGramRLCT.pi_angleMeasure_eq": "∀ (n : Nat),   Eq (MeasureTheory.Measure.pi fun x => PlanarCycleGramRLCT.angleMeasure)     (instHSMul.hSMul (instHPow.hPow (ENNReal.instInv.inv (ENNReal.ofReal Real.pi)) n)       (PlanarCycleGramRLCT.boxMeas (Set.Ioo (Real.instNeg.neg Real.pi) Real.pi) n))",
+      "PlanarCycleGramRLCT.pi_logRadialMeasure_eq": "∀ (n : Nat),   Eq (MeasureTheory.Measure.pi fun x => PlanarCycleGramRLCT.logRadialMeasure)     ((MeasureTheory.MeasureSpace.pi.volume.restrict           (Set.ofPred fun q => ∀ (i : Fin n), Real.instLT.lt 0 (q i))).withDensity       fun q => ENNReal.ofReal (Real.exp (instHMul.hMul (-2) (Finset.univ.sum fun i => q i))))",
+      "PlanarCycleGramRLCT.posOrthant_ae_eq_nonnegOrthant": "∀ (n : Nat),   (MeasureTheory.ae MeasureTheory.MeasureSpace.pi.volume).EventuallyEqSet     (Set.ofPred fun q => ∀ (i : Fin n), Real.instLT.lt 0 (q i))     (Set.ofPred fun q => ∀ (i : Fin n), Real.instLE.le 0 (q i))",
+      "PlanarCycleGramRLCT.prod_withDensity_eq": "∀ {α : Type u_1} {β : Type u_2} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β] (μ : MeasureTheory.Measure α)   (ν : MeasureTheory.Measure β) [MeasureTheory.SFinite μ] [MeasureTheory.SFinite ν] {f : α → ENNReal} {g : β → ENNReal},   Measurable f →     Measurable g →       Eq ((μ.withDensity f).prod (ν.withDensity g)) ((μ.prod ν).withDensity fun p => instHMul.hMul (f p.fst) (g p.snd))",
+      "PlanarCycleGramRLCT.sectionPolytope_subset_unitCube": "∀ {n : Nat} (k : Fin n), Set.instLE.le (PlanarCycleGramRLCT.sectionPolytope n k) (Set.univ.pi fun x => Set.Icc 0 1)",
+      "PlanarCycleGramRLCT.sectionVol_pos": "∀ {n : Nat}, instLENat.le 3 n → ∀ (k : Fin n), Real.instLT.lt 0 (PlanarCycleGramRLCT.sectionVol n k)",
+      "PlanarCycleGramRLCT.sectorShearEquiv_apply": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n) (s : Prod Real (Fin (instHSub.hSub n 1) → Real)) (i : Fin n),   Eq (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.sectorShearEquiv hn k) s i)     (if hi : Eq i (PlanarCycleGramRLCT.cycNext k) then       instHSub.hSub s.fst (s.snd (PlanarCycleGramRLCT.unomitIdx (PlanarCycleGramRLCT.cycNext k) k ⋯))     else s.snd (PlanarCycleGramRLCT.unomitIdx (PlanarCycleGramRLCT.cycNext k) i hi))",
+      "PlanarCycleGramRLCT.sectorShearEquiv_edgeSum_k": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n) (p : Real) (x : Fin (instHSub.hSub n 1) → Real),   Eq     (PlanarCycleGramRLCT.edgeSum       (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.sectorShearEquiv hn k) { fst := p, snd := x }) k)     p",
+      "PlanarCycleGramRLCT.sectorShearEquiv_smul": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n) (p : Real) (y : Fin (instHSub.hSub n 1) → Real),   Eq (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.sectorShearEquiv hn k) { fst := p, snd := instHSMul.hSMul p y })     (instHSMul.hSMul p (PlanarCycleGramRLCT.liftSection k y))",
+      "PlanarCycleGramRLCT.self_le_mul_exp_half": "∀ {a u : Real},   Real.instLT.lt 0 a →     Real.instLE.le 0 u →       Real.instLE.le u (instHMul.hMul (instHDiv.hDiv 2 a) (Real.exp (instHMul.hMul (instHDiv.hDiv a 2) u)))",
+      "PlanarCycleGramRLCT.sin_ge_sub_cube_div_six": "∀ {x : Real}, Real.instLE.le 0 x → Real.instLE.le (instHSub.hSub x (instHDiv.hDiv (instHPow.hPow x 3) 6)) (Real.sin x)",
+      "PlanarCycleGramRLCT.sincFun_sq_ge_of_abs_le": "∀ {x : Real},   Real.instLE.le (abs x) (instHDiv.hDiv Real.pi 2) →     Real.instLE.le (instHDiv.hDiv 4 (instHPow.hPow Real.pi 2)) (instHPow.hPow (PlanarCycleGramRLCT.sincFun x) 2)",
+      "PlanarCycleGramRLCT.sincFun_sq_le_one": "∀ (x : Real), Real.instLE.le (instHPow.hPow (PlanarCycleGramRLCT.sincFun x) 2) 1",
+      "PlanarCycleGramRLCT.smul_liftSection_mem_radialSector_iff": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (k : Fin n) {p : Real},       Real.instLT.lt 0 p →         ∀ (y : Fin (instHSub.hSub n 1) → Real),           Iff             (Set.instMembership.mem (PlanarCycleGramRLCT.radialSector n k)               (instHSMul.hSMul p (PlanarCycleGramRLCT.liftSection k y)))             (Set.instMembership.mem (PlanarCycleGramRLCT.sectionPolytope n k) y)",
+      "PlanarCycleGramRLCT.sq_div_two_le_exp": "∀ {y : Real}, Real.instLE.le 0 y → Real.instLE.le (instHDiv.hDiv (instHPow.hPow y 2) 2) (Real.exp y)",
+      "PlanarCycleGramRLCT.sq_le_mul_exp_half": "∀ {a u : Real},   Real.instLT.lt 0 a →     Real.instLE.le 0 u →       Real.instLE.le (instHPow.hPow u 2)         (instHMul.hMul (instHDiv.hDiv 8 (instHPow.hPow a 2)) (Real.exp (instHMul.hMul (instHDiv.hDiv a 2) u)))",
+      "PlanarCycleGramRLCT.sum_edgeSum": "∀ {n : Nat} (q : Fin n → Real),   Eq (Finset.univ.sum fun i => PlanarCycleGramRLCT.edgeSum q i) (instHMul.hMul 2 (Finset.univ.sum fun i => q i))",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "∀ (n : Nat),   instLENat.le 4 n →     Even n →       And         (∀ (h : Fin (instHSub.hSub n 1) → Real),           Eq (PlanarCycleGramRLCT.angIntLimit (instHSub.hSub n 1) h)             (instHDiv.hDiv (instHPow.hPow Real.pi (instHDiv.hDiv (instHSub.hSub n.cast 1) 2))               (instHAdd.hAdd 1 (Finset.univ.sum fun i => instHPow.hPow (h i) 2)).sqrt))         (Exists fun C =>           And (Real.instLT.lt 0 C)             (∀ (v : Real),               Real.instLT.lt 0 v →                 ∀ (h : Fin (instHSub.hSub n 1) → Real),                   (∀ (i : Fin (instHSub.hSub n 1)), And (Real.instLE.le 0 (h i)) (Real.instLE.le (h i) 1)) →                     Real.instLE.le                       (abs                         (instHSub.hSub (PlanarCycleGramRLCT.angInt n (instHSub.hSub n 1) v h)                           (PlanarCycleGramRLCT.angIntLimit (instHSub.hSub n 1) h)))                       (instHMul.hMul C (Real.instMin.min 1 (instHPow.hPow v (-2))))))",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "∀ (n : Nat),   instLENat.le 3 n →     Odd n →       Exists fun c =>         Exists fun C =>           And (Real.instLT.lt 0 c)             (And (Real.instLT.lt 0 C)               (∀ (v : Real),                 Real.instLT.lt 0 v →                   ∀ (h : Fin (instHSub.hSub n 1) → Real),                     (∀ (i : Fin (instHSub.hSub n 1)), And (Real.instLE.le 0 (h i)) (Real.instLE.le (h i) 1)) →                       Real.instLE.le (PlanarCycleGramRLCT.angInt n (instHSub.hSub n 1) v h)                         (instHMul.hMul C (Real.exp (instHMul.hMul (Real.instNeg.neg c) (instHPow.hPow v 2))))))",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "∀ (n : Nat),   instLENat.le 4 n →     Even n →       And (Real.instLT.lt 0 (PlanarCycleGramRLCT.evenConst n))         (Exists fun M =>           And (Real.instLT.lt 0 M)             (∀ (t : Real),               Real.instLE.le (instHMul.hMul 2 n.cast) t →                 Real.instLE.le                   (abs                     (instHSub.hSub (PlanarCycleGramRLCT.laplaceZ n t)                       (instHMul.hMul (PlanarCycleGramRLCT.evenConst n)                         (instHPow.hPow t (Real.instNeg.neg (instHDiv.hDiv (instHSub.hSub n.cast 1) 2))))))                   (instHMul.hMul M                     (instHPow.hPow t                       (instHSub.hSub (Real.instNeg.neg (instHDiv.hDiv (instHSub.hSub n.cast 1) 2)) (1 / 4))))))",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (t : Real),       Real.instLT.lt 0 t →         have L := instHMul.hMul (1 / 2) (Real.log (instHDiv.hDiv t (instHMul.hMul 2 n.cast)));         Eq (PlanarCycleGramRLCT.laplaceZ n t)           (instHMul.hMul             (instHMul.hMul               (instHMul.hMul (instHPow.hPow 2 n) (instHPow.hPow Real.pi (Real.instNeg.neg (instHSub.hSub n.cast 1))))               (Real.exp (instHMul.hMul (Real.instNeg.neg (instHSub.hSub n.cast 1)) L)))             (Finset.univ.sum fun k =>               MeasureTheory.integral                 (MeasureTheory.MeasureSpace.pi.volume.restrict (PlanarCycleGramRLCT.radialSector n k)) fun q =>                 instHMul.hMul (Real.exp (Real.instNeg.neg (PlanarCycleGramRLCT.edgeSum q k)))                   (PlanarCycleGramRLCT.angInt n (instHSub.hSub n 1)                     (Real.exp (instHSub.hSub L (PlanarCycleGramRLCT.edgeSum q k))) (PlanarCycleGramRLCT.pathH k q))))",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "∀ (n : Nat),   instLENat.le 3 n →     Exists fun C =>       And (Real.instLT.lt 0 C)         (Filter.Tendsto           (fun t =>             instHDiv.hDiv (PlanarCycleGramRLCT.laplaceZ n t)               (instHMul.hMul (instHPow.hPow t (Real.instNeg.neg (PlanarCycleGramRLCT.rlctVal n)))                 (instHPow.hPow (Real.log t) (instHSub.hSub (PlanarCycleGramRLCT.multVal n) 1))))           Filter.atTop (nhds C))",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (s : Complex),       Real.instLT.lt 0 s.re →         Real.instLT.lt s.re (PlanarCycleGramRLCT.rlctVal n) →           Eq (instHMul.hMul (Complex.Gamma s) (PlanarCycleGramRLCT.zetaFun n s))             (MeasureTheory.integral (Real.measureSpace.volume.restrict (Set.Ioi 0)) fun t =>               instHMul.hMul (instHPow.hPow (Complex.ofReal t) (instHSub.hSub s 1))                 (Complex.ofReal (PlanarCycleGramRLCT.laplaceZ n t)))",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "∀ (n : Nat),   instLENat.le 3 n →     Odd n →       And (∀ (k : Fin n), Real.instLT.lt 0 (PlanarCycleGramRLCT.sectionVol n k))         (And (Real.instLT.lt 0 (PlanarCycleGramRLCT.oddConst n))           (Filter.Tendsto             (fun t =>               instHDiv.hDiv (PlanarCycleGramRLCT.laplaceZ n t)                 (instHMul.hMul (instHPow.hPow t (Real.instNeg.neg (instHDiv.hDiv n.cast 2)))                   (instHPow.hPow (Real.log t) (instHSub.hSub n 1))))             Filter.atTop (nhds (PlanarCycleGramRLCT.oddConst n))))",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "∀ (n : Nat),   instLENat.le 3 n →     Odd n →       Exists fun ρ =>         Exists fun M =>           Exists fun P =>             And (Real.instLT.lt 0 ρ)               (And (Real.instLT.lt 0 M)                 (And (Eq P.natDegree (instHSub.hSub n 1))                   (And (Eq P.leadingCoeff (PlanarCycleGramRLCT.oddConst n))                     (∀ (t : Real),                       Real.instLE.le (instHMul.hMul 2 n.cast) t →                         Real.instLE.le                           (abs                             (instHSub.hSub (PlanarCycleGramRLCT.laplaceZ n t)                               (instHMul.hMul (instHPow.hPow t (Real.instNeg.neg (instHDiv.hDiv n.cast 2)))                                 (Polynomial.eval (Real.log t) P))))                           (instHMul.hMul M                             (instHPow.hPow t (instHSub.hSub (Real.instNeg.neg (instHDiv.hDiv n.cast 2)) ρ)))))))",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "∀ (n : Nat),   instLENat.le 3 n →     And       (Eq         (MeasureTheory.Measure.instFunLike.coe (PlanarCycleGramRLCT.priorMeasure n)           (Set.ofPred fun u => Eq (PlanarCycleGramRLCT.klDiv u) 0))         0)       (And         (∀ (a : Real),           Real.instLE.le 0 a →             Iff               (ENNReal.instPartialOrder.lt                 (MeasureTheory.lintegral (PlanarCycleGramRLCT.priorMeasure n) fun u =>                   instHPow.hPow (ENNReal.ofReal (PlanarCycleGramRLCT.klDiv u)) (Real.instNeg.neg a))                 ENNReal.instTop.top)               (Real.instLT.lt a (PlanarCycleGramRLCT.rlctVal n)))         (Eq (PlanarCycleGramRLCT.rlctSup n) (PlanarCycleGramRLCT.rlctVal n)))",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "∀ (n : Nat),   instLENat.le 3 n →     Exists fun ρ =>       Exists fun F =>         Exists fun g =>           And (Real.instLT.lt 0 ρ)             (And               (∀ (s : Complex),                 Real.instLT.lt s.re (PlanarCycleGramRLCT.rlctVal n) → Eq (F s) (PlanarCycleGramRLCT.zetaFun n s))               (And                 (DifferentiableOn Complex F                   (Set.instSDiff.sdiff                     (Set.ofPred fun s => Real.instLT.lt s.re (instHAdd.hAdd (PlanarCycleGramRLCT.rlctVal n) ρ))                     (Set.instSingletonSet.singleton (Complex.ofReal (PlanarCycleGramRLCT.rlctVal n)))))                 (And (AnalyticAt Complex g (Complex.ofReal (PlanarCycleGramRLCT.rlctVal n)))                   (And (Ne (g (Complex.ofReal (PlanarCycleGramRLCT.rlctVal n))) 0)                     (Filter.Eventually                       (fun s =>                         Eq (F s)                           (instHDiv.hDiv (g s)                             (instHPow.hPow (instHSub.hSub s (Complex.ofReal (PlanarCycleGramRLCT.rlctVal n)))                               (PlanarCycleGramRLCT.multVal n))))                       (nhdsWithin (Complex.ofReal (PlanarCycleGramRLCT.rlctVal n))                         (Set.instCompl.compl                           (Set.instSingletonSet.singleton (Complex.ofReal (PlanarCycleGramRLCT.rlctVal n))))))))))",
+      "PlanarCycleGramRLCT.unitVarGaussianKL_eq": "∀ (m : Real), Eq (PlanarCycleGramRLCT.unitVarGaussianKL m) (instHDiv.hDiv (instHPow.hPow m 2) 2)",
+      "PlanarCycleGramRLCT.unomitIdx_omitIdx": "∀ {n : Nat} (k : Fin n) (j : Fin (instHSub.hSub n 1)),   Eq (PlanarCycleGramRLCT.unomitIdx k (PlanarCycleGramRLCT.omitIdx k j) ⋯) j",
+      "PlanarCycleGramRLCT.volume_edgeSum_eq_one_zero": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {k i : Fin n},       Ne i k →         Eq           (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume             (Set.ofPred fun y => Eq (PlanarCycleGramRLCT.edgeSum (PlanarCycleGramRLCT.liftSection k y) i) 1))           0",
+      "PlanarCycleGramRLCT.volume_hyperplane_eq_zero": "∀ {m : Nat} {a : Fin m → Real},   Ne a 0 →     ∀ (c : Real),       Eq         (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume           (Set.ofPred fun x => Eq (PlanarCycleGramRLCT.linDot a x) c))         0",
+      "PlanarCycleGramRLCT.volume_preserving_sectorShearEquiv": "∀ {n : Nat} (hn : instLENat.le 2 n) (k : Fin n),   MeasureTheory.MeasurePreserving (EquivLike.toFunLike.coe (PlanarCycleGramRLCT.sectorShearEquiv hn k))     MeasureTheory.Measure.prod.measureSpace.volume MeasureTheory.MeasureSpace.pi.volume",
+      "PlanarCycleGramRLCT.volume_radialSector_inter_eq_zero": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {k j : Fin n},       Ne k j →         Eq           (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume             (Set.instInter.inter (PlanarCycleGramRLCT.radialSector n k) (PlanarCycleGramRLCT.radialSector n j)))           0",
+      "PlanarCycleGramRLCT.volume_sectionPolytope_lt_top": "∀ (n : Nat) (k : Fin n),   ENNReal.instPartialOrder.lt     (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume       (PlanarCycleGramRLCT.sectionPolytope n k))     ENNReal.instTop.top",
+      "PlanarCycleGramRLCT.volume_simplexSet_diff_open": "∀ {m : Nat} {v : Fin (instHAdd.hAdd m 1) → Fin m → Real},   Ne (PlanarCycleGramRLCT.simplexEdgeMat v).det 0 →     Eq       (MeasureTheory.Measure.instFunLike.coe MeasureTheory.MeasureSpace.pi.volume         (Set.instSDiff.sdiff (PlanarCycleGramRLCT.simplexSet v) (PlanarCycleGramRLCT.simplexOpen v)))       0"
+    },
+    "verify_axiom_queries_count": 126,
+    "trusted_definition_surface": [
+      "PlanarCycleGramRLCT.angBox (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.angInt (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.angIntLimit (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.angPot (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.angleMeasure (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.angleMeasure._proof_1 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.boxMeas (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.closingTrig (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.coneMat (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.coneSet (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.cycNext (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.cycNext_cyclePathEquiv_castSucc._proof_2 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cycNext_cyclePathEquiv_castSucc._proof_4 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cycNext_cyclePathEquiv_last._proof_2 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cycNext_cyclePathEquiv_last._proof_4 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cyclePathEquiv (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cyclePathEquiv._proof_12 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cyclePathEquiv._proof_19 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cyclePathEquiv._proof_2 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cyclePathEquiv._proof_4 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.cyclePathEquiv._proof_6 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.diskMeasure (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.diskMeasure._proof_1 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.dot2 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.edgeSum (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.evenConst (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.evenIntegral (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.householderEquiv (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.householderEquiv._proof_1 (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.householderEquiv._proof_2 (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.householderMap (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.householderMap._proof_1 (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.householderMap._proof_2 (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.householderMap._proof_3 (PlanarCycleGramRLCT.Section2)",
+      "PlanarCycleGramRLCT.klDiv (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.laplaceZ (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.liftSection (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.linDot (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.logPolar (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.logRadialMeasure (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.logRadialMeasure._proof_1 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.multVal (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.oddConst (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.oddG (PlanarCycleGramRLCT.Section4)",
+      "PlanarCycleGramRLCT.omitIdx (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.omitIdx._proof_1 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.omitIdx._proof_2 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.pathH (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.pathToOmitEquiv (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.pathToOmitEquiv._proof_14 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.pathToOmitEquiv._proof_19 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.pathToOmitEquiv._proof_3 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.pathToOmitEquiv._proof_8 (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.polySet (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.priorMeasure (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.radialSector (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.rawLogPolarMeasure (PlanarCycleGramRLCT.Section1)",
+      "PlanarCycleGramRLCT.rlctSup (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.rlctVal (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.sectionCenter (PlanarCycleGramRLCT.Section4)",
+      "PlanarCycleGramRLCT.sectionPolytope (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.sectionVol (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.sectorShearEquiv (PlanarCycleGramRLCT.Section4)",
+      "PlanarCycleGramRLCT.simplexEdgeMat (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.simplexOpen (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.simplexSet (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "PlanarCycleGramRLCT.sincFun (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unitDisk (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unitVarGaussianKL (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unitVarNormalPDF (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unitVarNormalPDF._proof_1 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unomitIdx (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unomitIdx._proof_1 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.unomitIdx._proof_2 (PlanarCycleGramRLCT.Defs)",
+      "PlanarCycleGramRLCT.zetaFun (PlanarCycleGramRLCT.Defs)",
+      "_private.PlanarCycleGramRLCT.PolytopeTriangulation.0.PlanarCycleGramRLCT.simplexEdgeMat._proof_1 (PlanarCycleGramRLCT.PolytopeTriangulation)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.sectionCenter._proof_1 (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.sectionCenter._proof_2 (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.sectorShearEquiv._proof_2 (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.shearProdEquiv (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.shearProdEquiv._proof_1 (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.shearProdEquiv._proof_2 (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.shearProdEquiv._proof_3 (PlanarCycleGramRLCT.Section4)",
+      "_private.PlanarCycleGramRLCT.Section4.0.PlanarCycleGramRLCT.shearProdEquiv._proof_4 (PlanarCycleGramRLCT.Section4)"
+    ],
+    "custom_definition_count": 84,
+    "spec_comparator_checked": 41,
+    "spec_comparator_theorems_checked": 11,
+    "spec_comparator_definitions_checked": 30,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "∀ {n : ℕ}, 1 ≤ n → ∀ (u : Fin n → ℝ × ℝ), 1 / ↑n * ∑ i : Fin n, PlanarCycleGramRLCT.unitVarGaussianKL (PlanarCycleGramRLCT.dot2 (u i) (u (PlanarCycleGramRLCT.cycNext i))) = PlanarCycleGramRLCT.klDiv u",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "∀ (n : ℕ),\n  3 ≤ n →\n    ∀ (t : ℝ),\n      0 < t →\n        have L := 1 / 2 * Real.log (t / (2 * ↑n));\n        PlanarCycleGramRLCT.laplaceZ n t = 2 ^ n * Real.pi ^ (-(↑n - 1)) * Real.exp (-(↑n - 1) * L) * ∑ k : Fin n, ∫ (q : Fin n → ℝ) in PlanarCycleGramRLCT.radialSector n k, Real.exp (-PlanarCycleGramRLCT.edgeSum q k) * PlanarCycleGramRLCT.angInt n (n - 1) (Real.exp (L - PlanarCycleGramRLCT.edgeSum q k)) (PlanarCycleGramRLCT.pathH k q)",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "∀ (n : ℕ), 3 ≤ n → Odd n → ∃ (c : ℝ) (C : ℝ), 0 < c ∧ 0 < C ∧ ∀ (v : ℝ), 0 < v → ∀ (h : Fin (n - 1) → ℝ), (∀ (i : Fin (n - 1)), 0 ≤ h i ∧ h i ≤ 1) → PlanarCycleGramRLCT.angInt n (n - 1) v h ≤ C * Real.exp (-c * v ^ 2)",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "∀ (n : ℕ), 4 ≤ n → Even n → (∀ (h : Fin (n - 1) → ℝ), PlanarCycleGramRLCT.angIntLimit (n - 1) h = Real.pi ^ ((↑n - 1) / 2) / √(1 + ∑ i : Fin (n - 1), h i ^ 2)) ∧ ∃ (C : ℝ), 0 < C ∧ ∀ (v : ℝ), 0 < v → ∀ (h : Fin (n - 1) → ℝ), (∀ (i : Fin (n - 1)), 0 ≤ h i ∧ h i ≤ 1) → |PlanarCycleGramRLCT.angInt n (n - 1) v h - PlanarCycleGramRLCT.angIntLimit (n - 1) h| ≤ C * min 1 (v ^ (-2))",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "∀ (n : ℕ), 4 ≤ n → Even n → 0 < PlanarCycleGramRLCT.evenConst n ∧ ∃ (M : ℝ), 0 < M ∧ ∀ (t : ℝ), 2 * ↑n ≤ t → |PlanarCycleGramRLCT.laplaceZ n t - PlanarCycleGramRLCT.evenConst n * t ^ (-((↑n - 1) / 2))| ≤ M * t ^ (-((↑n - 1) / 2) - 1 / 4)",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "∀ (n : ℕ), 3 ≤ n → Odd n → (∀ (k : Fin n), 0 < PlanarCycleGramRLCT.sectionVol n k) ∧ 0 < PlanarCycleGramRLCT.oddConst n ∧ Filter.Tendsto (fun (t : ℝ) => PlanarCycleGramRLCT.laplaceZ n t / (t ^ (-(↑n / 2)) * Real.log t ^ (n - 1))) Filter.atTop (nhds (PlanarCycleGramRLCT.oddConst n))",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "∀ (n : ℕ), 3 ≤ n → Odd n → ∃ (ρ : ℝ) (M : ℝ) (P : Polynomial ℝ), 0 < ρ ∧ 0 < M ∧ P.natDegree = n - 1 ∧ P.leadingCoeff = PlanarCycleGramRLCT.oddConst n ∧ ∀ (t : ℝ), 2 * ↑n ≤ t → |PlanarCycleGramRLCT.laplaceZ n t - t ^ (-(↑n / 2)) * Polynomial.eval (Real.log t) P| ≤ M * t ^ (-(↑n / 2) - ρ)",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "∀ (n : ℕ), 3 ≤ n → ∀ (s : ℂ), 0 < s.re → s.re < PlanarCycleGramRLCT.rlctVal n → Complex.Gamma s * PlanarCycleGramRLCT.zetaFun n s = ∫ (t : ℝ) in Set.Ioi 0, ↑t ^ (s - 1) * ↑(PlanarCycleGramRLCT.laplaceZ n t)",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "∀ (n : ℕ), 3 ≤ n → ∃ (C : ℝ), 0 < C ∧ Filter.Tendsto (fun (t : ℝ) => PlanarCycleGramRLCT.laplaceZ n t / (t ^ (-PlanarCycleGramRLCT.rlctVal n) * Real.log t ^ (PlanarCycleGramRLCT.multVal n - 1))) Filter.atTop (nhds C)",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "∀ (n : ℕ), 3 ≤ n → (PlanarCycleGramRLCT.priorMeasure n) {u : Fin n → ℝ × ℝ | PlanarCycleGramRLCT.klDiv u = 0} = 0 ∧ (∀ (a : ℝ), 0 ≤ a → (∫⁻ (u : Fin n → ℝ × ℝ), ENNReal.ofReal (PlanarCycleGramRLCT.klDiv u) ^ (-a) ∂PlanarCycleGramRLCT.priorMeasure n < ⊤ ↔ a < PlanarCycleGramRLCT.rlctVal n)) ∧ PlanarCycleGramRLCT.rlctSup n = PlanarCycleGramRLCT.rlctVal n",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "∀ (n : ℕ), 3 ≤ n → ∃ (ρ : ℝ) (F : ℂ → ℂ) (g : ℂ → ℂ), 0 < ρ ∧ (∀ (s : ℂ), s.re < PlanarCycleGramRLCT.rlctVal n → F s = PlanarCycleGramRLCT.zetaFun n s) ∧ DifferentiableOn ℂ F ({s : ℂ | s.re < PlanarCycleGramRLCT.rlctVal n + ρ} \\ {↑(PlanarCycleGramRLCT.rlctVal n)}) ∧ AnalyticAt ℂ g ↑(PlanarCycleGramRLCT.rlctVal n) ∧ g ↑(PlanarCycleGramRLCT.rlctVal n) ≠ 0 ∧ ∀ᶠ (s : ℂ) in nhdsWithin ↑(PlanarCycleGramRLCT.rlctVal n) {↑(PlanarCycleGramRLCT.rlctVal n)}ᶜ, F s = g s / (s - ↑(PlanarCycleGramRLCT.rlctVal n)) ^ PlanarCycleGramRLCT.multVal n"
+    },
+    "statement_sha256": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "2091caae0f12b47954ebbcb228360e6521f0dc72da8cc85d38e2f056bb0250f8",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "0f7bbf86f0cd5f4d268ada02c689d0f8c36edcb8e5f29976b70741e055c2f7a3",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "e57bcca293dcb50734aabb202d929161f9f91b23657f0c15b43427cef19c1c16",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "db2e8ea2d53440d3d737eeb6ba6e6cba07c3f9f49c34e9e4d6e3806c0d6327e7",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "94b50a5e23b8195fa42113a73d0ac9a3cfec18b6eb3043927ff514a072cb3084",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "09c647aba95c5804c9bf1bc78ab33a4c6ddd49e0e173ee71d2b6f1463116fb0c",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "417e86df33ffeff7ee048d24622f458f3389b6fa94ca53cfb1dffed75159bb39",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "198b9b799693eb187ec34b52b47126bb6a92ba9b500d18d3c8f58834193ec13f",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "cdd8fd9fb515aba7ca645b1a851338d9a031838fbc9661327d6ba537270847de",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "8c30a492b498524d035c6b4f7918318b6f0d9cf05ae7ec659d396c41ac289ada",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "1bb4f6e11c5b0a66b395f4103e354015a9f742e2e820d610f85751f76ecc6896"
+    },
+    "binders": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": 3,
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": 4,
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": 3,
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": 3,
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": 3,
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": 3,
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": 3,
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": 5,
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": 2,
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": 2,
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": 2
+    },
+    "witness_coverage": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "required",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "required",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "required",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "required",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "required",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "required",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "required",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "required",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "required",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "required",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "required"
+    },
+    "nonvacuity": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "∃ (n : ℕ) (_ : 1 ≤ n) (u : Fin n → ℝ × ℝ), True",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "∃ (n : ℕ) (_ : 3 ≤ n) (t : ℝ) (_ : 0 < t), True",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "∃ (n : ℕ) (_ : 4 ≤ n) (_ : Even n), True",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "∃ (n : ℕ) (_ : 4 ≤ n) (_ : Even n), True",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "∃ (n : ℕ) (_ : 3 ≤ n) (s : ℂ) (_ : 0 < s.re) (_ : s.re < PlanarCycleGramRLCT.rlctVal n), True",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "∃ (n : ℕ) (_ : 3 ≤ n), True",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "∃ (n : ℕ) (_ : 3 ≤ n), True",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+    },
+    "witnesses": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": [
+        "PlanarCycleGramRLCT.Sanity.witness_lemma_gaussian_kl_identity"
+      ],
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_even",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_even_cycle_expansion"
+      ],
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_leading_const",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_poly_expansion"
+      ],
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_even",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_even_cycle_expansion"
+      ],
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_exact_integral_reduction"
+      ],
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_rlct_supremum",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_zeta_meromorphic_pole"
+      ],
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_mellin_gamma_identity"
+      ],
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_leading_const",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_poly_expansion"
+      ],
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_leading_const",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_poly_expansion"
+      ],
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_rlct_supremum",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_zeta_meromorphic_pole"
+      ],
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": [
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_rlct_supremum",
+        "PlanarCycleGramRLCT.Sanity.witness_theorem_zeta_meromorphic_pole"
+      ]
+    },
+    "surface": [
+      "PlanarCycleGramRLCT.klDiv",
+      "PlanarCycleGramRLCT.cycNext",
+      "PlanarCycleGramRLCT.dot2",
+      "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "PlanarCycleGramRLCT.pathH",
+      "PlanarCycleGramRLCT.omitIdx",
+      "PlanarCycleGramRLCT.edgeSum",
+      "PlanarCycleGramRLCT.angInt",
+      "PlanarCycleGramRLCT.angPot",
+      "PlanarCycleGramRLCT.closingTrig",
+      "PlanarCycleGramRLCT.sincFun",
+      "PlanarCycleGramRLCT.angBox",
+      "PlanarCycleGramRLCT.radialSector",
+      "PlanarCycleGramRLCT.laplaceZ",
+      "PlanarCycleGramRLCT.priorMeasure",
+      "PlanarCycleGramRLCT.diskMeasure",
+      "PlanarCycleGramRLCT.unitDisk",
+      "PlanarCycleGramRLCT.angIntLimit",
+      "PlanarCycleGramRLCT.evenConst",
+      "PlanarCycleGramRLCT.evenIntegral",
+      "PlanarCycleGramRLCT.oddConst",
+      "PlanarCycleGramRLCT.sectionVol",
+      "PlanarCycleGramRLCT.sectionPolytope",
+      "PlanarCycleGramRLCT.liftSection",
+      "PlanarCycleGramRLCT.unomitIdx",
+      "PlanarCycleGramRLCT.zetaFun",
+      "PlanarCycleGramRLCT.rlctVal",
+      "PlanarCycleGramRLCT.multVal",
+      "PlanarCycleGramRLCT.rlctSup"
+    ],
+    "domain_model_surface": [
+      "PlanarCycleGramRLCT.klDiv",
+      "PlanarCycleGramRLCT.cycNext",
+      "PlanarCycleGramRLCT.dot2",
+      "PlanarCycleGramRLCT.unitVarGaussianKL",
+      "PlanarCycleGramRLCT.unitVarNormalPDF",
+      "PlanarCycleGramRLCT.pathH",
+      "PlanarCycleGramRLCT.omitIdx",
+      "PlanarCycleGramRLCT.edgeSum",
+      "PlanarCycleGramRLCT.angInt",
+      "PlanarCycleGramRLCT.angPot",
+      "PlanarCycleGramRLCT.closingTrig",
+      "PlanarCycleGramRLCT.sincFun",
+      "PlanarCycleGramRLCT.angBox",
+      "PlanarCycleGramRLCT.radialSector",
+      "PlanarCycleGramRLCT.laplaceZ",
+      "PlanarCycleGramRLCT.priorMeasure",
+      "PlanarCycleGramRLCT.diskMeasure",
+      "PlanarCycleGramRLCT.unitDisk",
+      "PlanarCycleGramRLCT.angIntLimit",
+      "PlanarCycleGramRLCT.evenConst",
+      "PlanarCycleGramRLCT.evenIntegral",
+      "PlanarCycleGramRLCT.oddConst",
+      "PlanarCycleGramRLCT.sectionVol",
+      "PlanarCycleGramRLCT.sectionPolytope",
+      "PlanarCycleGramRLCT.liftSection",
+      "PlanarCycleGramRLCT.unomitIdx",
+      "PlanarCycleGramRLCT.zetaFun",
+      "PlanarCycleGramRLCT.rlctVal",
+      "PlanarCycleGramRLCT.multVal",
+      "PlanarCycleGramRLCT.rlctSup"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.angBox",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.angInt",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.angIntLimit",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.angPot",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.diskMeasure",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.evenConst",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.evenIntegral",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.evenIntegral",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.klDiv",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.laplaceZ",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.lemma_gaussian_kl_identity",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.liftSection",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.oddConst",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.omitIdx",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.pathH",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.rlctSup",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.rlctVal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.sectionPolytope",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.sectionVol",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.sectionVol",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.sincFun",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_odd",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+        "details": [
+          "Polynomial.natDegree",
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PlanarCycleGramRLCT.unomitIdx",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PlanarCycleGramRLCT.zetaFun",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.dot2"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.dot2_pos",
+        "statement": "PlanarCycleGramRLCT.dot2 (1, 2) (3, 4) = 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.sincFun"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.sincFun_pos",
+        "statement": "PlanarCycleGramRLCT.sincFun 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.angIntLimit"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angIntLimit_pos",
+        "statement": "(PlanarCycleGramRLCT.angIntLimit 0 fun (x : Fin 0) => 0) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.rlctSup"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.rlctSup_neg",
+        "statement": "PlanarCycleGramRLCT.rlctSup 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.klDiv"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.klDiv_pos",
+        "statement": "(PlanarCycleGramRLCT.klDiv fun (x : Fin 3) => (1, 0)) = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.sincFun"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.sincFun_neg",
+        "statement": "PlanarCycleGramRLCT.sincFun Real.pi ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.rlctVal"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.rlctVal_neg",
+        "statement": "PlanarCycleGramRLCT.rlctVal 5 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.cycNext"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.cycNext_neg",
+        "statement": "PlanarCycleGramRLCT.cycNext 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.evenIntegral"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.evenIntegral_pos",
+        "statement": "PlanarCycleGramRLCT.evenIntegral 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.priorMeasure"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.priorMeasure_neg",
+        "statement": "(PlanarCycleGramRLCT.priorMeasure 0) Set.univ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.multVal"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.multVal_neg",
+        "statement": "PlanarCycleGramRLCT.multVal 4 ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.radialSector"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.radialSector_pos",
+        "statement": "![1, 1, 0] ∈ PlanarCycleGramRLCT.radialSector 3 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.angBox"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angBox_neg",
+        "statement": "(fun (x : Fin 2) => 2) ∉ PlanarCycleGramRLCT.angBox 2 1 fun (x : Fin 2) => 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.cycNext"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.cycNext_pos",
+        "statement": "PlanarCycleGramRLCT.cycNext 2 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_even",
+        "statement": "∃ (n : ℕ) (_ : 4 ≤ n) (_ : Even n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_even_cycle_expansion",
+        "statement": "∃ (n : ℕ) (_ : 4 ≤ n) (_ : Even n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.dot2"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.dot2_neg",
+        "statement": "PlanarCycleGramRLCT.dot2 (1, 0) (0, 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.sectionPolytope"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.sectionPolytope_neg",
+        "statement": "![2, 0] ∉ PlanarCycleGramRLCT.sectionPolytope 3 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.sectionVol"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.sectionVol_neg",
+        "statement": "PlanarCycleGramRLCT.sectionVol 3 0 ≠ -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.diskMeasure"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.diskMeasure_neg",
+        "statement": "PlanarCycleGramRLCT.diskMeasure Set.univ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.unitVarGaussianKL"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unitVarGaussianKL_neg",
+        "statement": "PlanarCycleGramRLCT.unitVarGaussianKL 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.angInt"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angInt_neg",
+        "statement": "(PlanarCycleGramRLCT.angInt 4 0 1 fun (x : Fin 0) => 0) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.zetaFun"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.zetaFun_pos",
+        "statement": "PlanarCycleGramRLCT.zetaFun 0 1 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.evenConst"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.evenConst_pos",
+        "statement": "PlanarCycleGramRLCT.evenConst 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.closingTrig"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.closingTrig_neg",
+        "statement": "PlanarCycleGramRLCT.closingTrig 3 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.angInt"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angInt_pos",
+        "statement": "(PlanarCycleGramRLCT.angInt 4 0 1 fun (x : Fin 0) => 0) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.oddConst"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.oddConst_neg",
+        "statement": "PlanarCycleGramRLCT.oddConst 3 ≠ -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.pathH"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.pathH_pos",
+        "statement": "PlanarCycleGramRLCT.pathH 0 (fun (x : Fin 3) => 0) 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.unomitIdx",
+          "PlanarCycleGramRLCT.Sanity.unomitIdx_pos._proof_1"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unomitIdx_pos",
+        "statement": "PlanarCycleGramRLCT.unomitIdx 1 2 PlanarCycleGramRLCT.Sanity.unomitIdx_pos._proof_1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.zetaFun"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.zetaFun_neg",
+        "statement": "PlanarCycleGramRLCT.zetaFun 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.multVal"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.multVal_pos",
+        "statement": "PlanarCycleGramRLCT.multVal 4 = 1 ∧ PlanarCycleGramRLCT.multVal 5 = 5"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.omitIdx"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.omitIdx_neg",
+        "statement": "PlanarCycleGramRLCT.omitIdx 1 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_laplace_asymptotic",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.unitDisk"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unitDisk_neg",
+        "statement": "(1, 1) ∉ PlanarCycleGramRLCT.unitDisk"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.closingTrig"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.closingTrig_pos",
+        "statement": "PlanarCycleGramRLCT.closingTrig 4 0 = 0 ∧ PlanarCycleGramRLCT.closingTrig 3 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.oddConst"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.oddConst_pos",
+        "statement": "0 ≤ PlanarCycleGramRLCT.oddConst 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.priorMeasure"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.priorMeasure_pos",
+        "statement": "(PlanarCycleGramRLCT.priorMeasure 3) ∅ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.sectionPolytope"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.sectionPolytope_pos",
+        "statement": "![1 / 2, 1 / 4] ∈ PlanarCycleGramRLCT.sectionPolytope 3 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_zeta_meromorphic_pole",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.diskMeasure"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.diskMeasure_pos",
+        "statement": "PlanarCycleGramRLCT.diskMeasure ∅ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_leading_const",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.angBox"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angBox_pos",
+        "statement": "0 ∈ PlanarCycleGramRLCT.angBox 2 1 fun (x : Fin 2) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_odd_cycle_poly_expansion",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.unomitIdx",
+          "PlanarCycleGramRLCT.Sanity.unomitIdx_neg._proof_1"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unomitIdx_neg",
+        "statement": "PlanarCycleGramRLCT.unomitIdx 1 0 PlanarCycleGramRLCT.Sanity.unomitIdx_neg._proof_1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.sectionVol"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.sectionVol_pos",
+        "statement": "0 ≤ PlanarCycleGramRLCT.sectionVol 3 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.evenConst"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.evenConst_neg",
+        "statement": "PlanarCycleGramRLCT.evenConst 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.liftSection"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.liftSection_pos",
+        "statement": "PlanarCycleGramRLCT.liftSection 0 ![1 / 2, 1 / 4] 1 = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.angPot"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angPot_pos",
+        "statement": "(PlanarCycleGramRLCT.angPot 3 2 1 (fun (x : Fin 2) => 0) fun (x : Fin 2) => 0) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.unitVarNormalPDF"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unitVarNormalPDF_pos",
+        "statement": "0 < PlanarCycleGramRLCT.unitVarNormalPDF 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.pathH"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.pathH_neg",
+        "statement": "PlanarCycleGramRLCT.pathH 0 ![1, 1, 0] 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.unitVarNormalPDF"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unitVarNormalPDF_neg",
+        "statement": "PlanarCycleGramRLCT.unitVarNormalPDF 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.angIntLimit"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angIntLimit_neg",
+        "statement": "(PlanarCycleGramRLCT.angIntLimit 0 fun (x : Fin 0) => 0) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_rlct_supremum",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.klDiv"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.klDiv_neg",
+        "statement": "(PlanarCycleGramRLCT.klDiv fun (x : Fin 3) => (0, 0)) ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.rlctVal"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_mellin_gamma_identity",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (s : ℂ) (_ : 0 < s.re) (_ : s.re < PlanarCycleGramRLCT.rlctVal n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.rlctVal"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.rlctVal_pos",
+        "statement": "PlanarCycleGramRLCT.rlctVal 4 = 3 / 2 ∧ PlanarCycleGramRLCT.rlctVal 3 = 3 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.laplaceZ"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.laplaceZ_pos",
+        "statement": "PlanarCycleGramRLCT.laplaceZ 0 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.angPot"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.angPot_neg",
+        "statement": "(PlanarCycleGramRLCT.angPot 4 3 1 (fun (x : Fin 3) => 0) fun (x : Fin 3) => 0) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.edgeSum"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.edgeSum_neg",
+        "statement": "PlanarCycleGramRLCT.edgeSum ![1, 2, 3] 0 ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.rlctSup"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.rlctSup_pos",
+        "statement": "PlanarCycleGramRLCT.rlctSup 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.liftSection"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.liftSection_neg",
+        "statement": "PlanarCycleGramRLCT.liftSection 0 ![1 / 2, 1 / 4] 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.radialSector"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.radialSector_neg",
+        "statement": "![0, 1, 1] ∉ PlanarCycleGramRLCT.radialSector 3 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.omitIdx"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.omitIdx_pos",
+        "statement": "PlanarCycleGramRLCT.omitIdx 1 1 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_exact_integral_reduction",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (t : ℝ) (_ : 0 < t), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.laplaceZ"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.laplaceZ_neg",
+        "statement": "PlanarCycleGramRLCT.laplaceZ 0 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.unitVarGaussianKL"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unitVarGaussianKL_pos",
+        "statement": "PlanarCycleGramRLCT.unitVarGaussianKL 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.edgeSum"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.edgeSum_pos",
+        "statement": "PlanarCycleGramRLCT.edgeSum ![1, 2, 3] 2 = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PlanarCycleGramRLCT.unitDisk"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.unitDisk_pos",
+        "statement": "(0, 0) ∈ PlanarCycleGramRLCT.unitDisk"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PlanarCycleGramRLCT.evenIntegral"
+        ],
+        "name": "PlanarCycleGramRLCT.Sanity.evenIntegral_neg",
+        "statement": "PlanarCycleGramRLCT.evenIntegral 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_lemma_gaussian_kl_identity",
+        "statement": "∃ (n : ℕ) (_ : 1 ≤ n) (x : Fin n → ℝ × ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PlanarCycleGramRLCT.Sanity.witness_theorem_angular_bounds_odd",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PlanarCycleGramRLCT.Sanity.angBox_pos",
+        "PlanarCycleGramRLCT.Sanity.angIntLimit_pos",
+        "PlanarCycleGramRLCT.Sanity.angInt_pos",
+        "PlanarCycleGramRLCT.Sanity.angPot_pos",
+        "PlanarCycleGramRLCT.Sanity.closingTrig_pos",
+        "PlanarCycleGramRLCT.Sanity.cycNext_pos",
+        "PlanarCycleGramRLCT.Sanity.diskMeasure_pos",
+        "PlanarCycleGramRLCT.Sanity.dot2_pos",
+        "PlanarCycleGramRLCT.Sanity.edgeSum_pos",
+        "PlanarCycleGramRLCT.Sanity.evenConst_pos",
+        "PlanarCycleGramRLCT.Sanity.evenIntegral_pos",
+        "PlanarCycleGramRLCT.Sanity.klDiv_pos",
+        "PlanarCycleGramRLCT.Sanity.laplaceZ_pos",
+        "PlanarCycleGramRLCT.Sanity.liftSection_pos",
+        "PlanarCycleGramRLCT.Sanity.multVal_pos",
+        "PlanarCycleGramRLCT.Sanity.oddConst_pos",
+        "PlanarCycleGramRLCT.Sanity.omitIdx_pos",
+        "PlanarCycleGramRLCT.Sanity.pathH_pos",
+        "PlanarCycleGramRLCT.Sanity.priorMeasure_pos",
+        "PlanarCycleGramRLCT.Sanity.radialSector_pos",
+        "PlanarCycleGramRLCT.Sanity.rlctSup_pos",
+        "PlanarCycleGramRLCT.Sanity.rlctVal_pos",
+        "PlanarCycleGramRLCT.Sanity.sectionPolytope_pos",
+        "PlanarCycleGramRLCT.Sanity.sectionVol_pos",
+        "PlanarCycleGramRLCT.Sanity.sincFun_pos",
+        "PlanarCycleGramRLCT.Sanity.unitDisk_pos",
+        "PlanarCycleGramRLCT.Sanity.unitVarGaussianKL_pos",
+        "PlanarCycleGramRLCT.Sanity.unitVarNormalPDF_pos",
+        "PlanarCycleGramRLCT.Sanity.unomitIdx_pos",
+        "PlanarCycleGramRLCT.Sanity.zetaFun_pos"
+      ],
+      "negative": [
+        "PlanarCycleGramRLCT.Sanity.angBox_neg",
+        "PlanarCycleGramRLCT.Sanity.angIntLimit_neg",
+        "PlanarCycleGramRLCT.Sanity.angInt_neg",
+        "PlanarCycleGramRLCT.Sanity.angPot_neg",
+        "PlanarCycleGramRLCT.Sanity.closingTrig_neg",
+        "PlanarCycleGramRLCT.Sanity.cycNext_neg",
+        "PlanarCycleGramRLCT.Sanity.diskMeasure_neg",
+        "PlanarCycleGramRLCT.Sanity.dot2_neg",
+        "PlanarCycleGramRLCT.Sanity.edgeSum_neg",
+        "PlanarCycleGramRLCT.Sanity.evenConst_neg",
+        "PlanarCycleGramRLCT.Sanity.evenIntegral_neg",
+        "PlanarCycleGramRLCT.Sanity.klDiv_neg",
+        "PlanarCycleGramRLCT.Sanity.laplaceZ_neg",
+        "PlanarCycleGramRLCT.Sanity.liftSection_neg",
+        "PlanarCycleGramRLCT.Sanity.multVal_neg",
+        "PlanarCycleGramRLCT.Sanity.oddConst_neg",
+        "PlanarCycleGramRLCT.Sanity.omitIdx_neg",
+        "PlanarCycleGramRLCT.Sanity.pathH_neg",
+        "PlanarCycleGramRLCT.Sanity.priorMeasure_neg",
+        "PlanarCycleGramRLCT.Sanity.radialSector_neg",
+        "PlanarCycleGramRLCT.Sanity.rlctSup_neg",
+        "PlanarCycleGramRLCT.Sanity.rlctVal_neg",
+        "PlanarCycleGramRLCT.Sanity.sectionPolytope_neg",
+        "PlanarCycleGramRLCT.Sanity.sectionVol_neg",
+        "PlanarCycleGramRLCT.Sanity.sincFun_neg",
+        "PlanarCycleGramRLCT.Sanity.unitDisk_neg",
+        "PlanarCycleGramRLCT.Sanity.unitVarGaussianKL_neg",
+        "PlanarCycleGramRLCT.Sanity.unitVarNormalPDF_neg",
+        "PlanarCycleGramRLCT.Sanity.unomitIdx_neg",
+        "PlanarCycleGramRLCT.Sanity.zetaFun_neg"
+      ]
+    }
+  }
+}

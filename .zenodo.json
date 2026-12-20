@@ -1,0 +1,80 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Cycle Parity and Pole Multiplicity in Planar Gram Regression",
+  "description": "Standalone Lean 4.35 + Mathlib formalization for the planar cycle Gram model on the cycle C_n (n >= 3), with K(u) = (1/(2n)) sum_i (u_i . u_{i+1})^2 and u uniform on the n-fold product of the closed unit disk. The pair (lambda_n, m_n) is defined by the explicit formula ((n - 1)/2, 1) for even n and (n/2, n) for odd n. For every n >= 3 the main theorems prove: Z_n(t) / (t^{-lambda_n} (log t)^{m_n - 1}) tends to a positive constant as t -> infinity, where Z_n(t) is the Laplace integral of exp(-t K); for every real a >= 0, the integral of K^{-a} is finite if and only if a < lambda_n, so lambda_n is that integrability supremum; and the zeta function of K continues meromorphically to Re s < lambda_n + rho for some rho > 0 with a pole of exact order m_n at lambda_n. No resolution-of-singularities definition of the real log canonical threshold is formalized. All 11 of 11 compared theorems (3 main, 8 supporting) are proved unconditionally (zero sorry in the proved library while Challenge.lean holds 11 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "singular learning theory",
+    "real log canonical threshold",
+    "Laplace integral asymptotics",
+    "Gram matrices"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.02585",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1411.3674",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2512.22954",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1801.07916",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1003.5338",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1209.0285",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.neunet.2005.03.014",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.21638",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2304.13299",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2511.15419",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

@@ -1,0 +1,141 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import PlanarCycleGramRLCT
+
+/-!
+# Axiom Audit (126 Public Theorems and Lemmas, Including All 11 Compared Theorems)
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+-/
+
+#print axioms PlanarCycleGramRLCT.abs_det_householderEquiv
+#print axioms PlanarCycleGramRLCT.abs_exp_neg_sub_le
+#print axioms PlanarCycleGramRLCT.abs_sin_ge_two_div_pi
+#print axioms PlanarCycleGramRLCT.abs_sin_sq_sub_sq_le
+#print axioms PlanarCycleGramRLCT.abs_sincFun_sq_sub_one_le
+#print axioms PlanarCycleGramRLCT.ae_strict_edgeSum_sectionPolytope
+#print axioms PlanarCycleGramRLCT.angIntLimit_eq
+#print axioms PlanarCycleGramRLCT.angInt_box_diff_bound
+#print axioms PlanarCycleGramRLCT.angInt_le_const
+#print axioms PlanarCycleGramRLCT.angInt_nonneg
+#print axioms PlanarCycleGramRLCT.angInt_tail_bound
+#print axioms PlanarCycleGramRLCT.angPot_ge_path_bound
+#print axioms PlanarCycleGramRLCT.angPot_odd_ge
+#print axioms PlanarCycleGramRLCT.angleMeasure_univ
+#print axioms PlanarCycleGramRLCT.boxMeas_eq_volume_restrict
+#print axioms PlanarCycleGramRLCT.boxMeas_mono
+#print axioms PlanarCycleGramRLCT.continuous_liftSection
+#print axioms PlanarCycleGramRLCT.cos_sq_closing_eq_closingTrig
+#print axioms PlanarCycleGramRLCT.cube_subset_sectionPolytope
+#print axioms PlanarCycleGramRLCT.cycNext_cyclePathEquiv_castSucc
+#print axioms PlanarCycleGramRLCT.cycNext_cyclePathEquiv_last
+#print axioms PlanarCycleGramRLCT.cycNext_injective
+#print axioms PlanarCycleGramRLCT.cycNext_ne_self
+#print axioms PlanarCycleGramRLCT.cyclePathEquiv_last
+#print axioms PlanarCycleGramRLCT.dot2_sq_le_one
+#print axioms PlanarCycleGramRLCT.edgeSum_sectionCenter_lt_one
+#print axioms PlanarCycleGramRLCT.edgeSum_sector_ge_avg
+#print axioms PlanarCycleGramRLCT.evenIntegral_pos
+#print axioms PlanarCycleGramRLCT.exists_polytope_triangulation
+#print axioms PlanarCycleGramRLCT.exists_sector_cone_triangulation
+#print axioms PlanarCycleGramRLCT.exists_strict_edgeSum_of_det_ne_zero
+#print axioms PlanarCycleGramRLCT.exp_mul_exp_neg_exp_le
+#print axioms PlanarCycleGramRLCT.exp_neg_edgeSum_div_sqrt_pathH
+#print axioms PlanarCycleGramRLCT.fixed_q_angle_integral
+#print axioms PlanarCycleGramRLCT.fixed_q_angle_to_delta
+#print axioms PlanarCycleGramRLCT.householderMap_involutive
+#print axioms PlanarCycleGramRLCT.householderMap_preserves_sum_sq
+#print axioms PlanarCycleGramRLCT.householderMap_symm_dot
+#print axioms PlanarCycleGramRLCT.iUnion_radialSector
+#print axioms PlanarCycleGramRLCT.integrableOn_evenIntegrand
+#print axioms PlanarCycleGramRLCT.integrableOn_exp_neg_angPot
+#print axioms PlanarCycleGramRLCT.integrableOn_exp_neg_mul_Ioi_pos
+#print axioms PlanarCycleGramRLCT.integrableOn_exp_neg_mul_edgeSum_sector
+#print axioms PlanarCycleGramRLCT.integrableOn_exp_neg_mul_edgeSum_sector_s4
+#print axioms PlanarCycleGramRLCT.integrableOn_exp_neg_mul_sum_nonneg
+#print axioms PlanarCycleGramRLCT.integrable_angIntLimit
+#print axioms PlanarCycleGramRLCT.integrable_exp_neg_mul_abs
+#print axioms PlanarCycleGramRLCT.integrable_mul_exp_neg_half_sq
+#print axioms PlanarCycleGramRLCT.integrable_pi_exp_neg_mul_sum_sq
+#print axioms PlanarCycleGramRLCT.integrable_pi_prod_fin
+#print axioms PlanarCycleGramRLCT.integrable_pi_sum_sq_mul_exp
+#print axioms PlanarCycleGramRLCT.integrable_pi_sum_sq_sq_mul_exp
+#print axioms PlanarCycleGramRLCT.integral_Ioo_neg_half_pi_add_of_periodic
+#print axioms PlanarCycleGramRLCT.integral_Ioo_neg_pi_pi_of_periodic
+#print axioms PlanarCycleGramRLCT.integral_boxMeas_neg_pi_pi_eq
+#print axioms PlanarCycleGramRLCT.integral_boxMeas_scale
+#print axioms PlanarCycleGramRLCT.integral_comp_smul_fin
+#print axioms PlanarCycleGramRLCT.integral_exp_mul_exp_neg_exp_two
+#print axioms PlanarCycleGramRLCT.integral_exp_neg_mul_Ioi_pos
+#print axioms PlanarCycleGramRLCT.integral_path_shear
+#print axioms PlanarCycleGramRLCT.integral_pi_exp_neg_mul_sum_sq
+#print axioms PlanarCycleGramRLCT.integral_pi_prod_fin
+#print axioms PlanarCycleGramRLCT.integral_radialSector_eq_cone
+#print axioms PlanarCycleGramRLCT.isClosed_sectionPolytope
+#print axioms PlanarCycleGramRLCT.klDiv_le_half
+#print axioms PlanarCycleGramRLCT.klDiv_nonneg
+#print axioms PlanarCycleGramRLCT.lemma_gaussian_kl_identity
+#print axioms PlanarCycleGramRLCT.liftSection_apply_cycNext
+#print axioms PlanarCycleGramRLCT.liftSection_apply_omitIdx
+#print axioms PlanarCycleGramRLCT.liftSection_edgeSum_self
+#print axioms PlanarCycleGramRLCT.liftSection_sectionCenter
+#print axioms PlanarCycleGramRLCT.logRadialMeasure_univ
+#print axioms PlanarCycleGramRLCT.map_logPolar_eq_diskMeasure
+#print axioms PlanarCycleGramRLCT.measurableSet_angBox
+#print axioms PlanarCycleGramRLCT.measurableSet_radialSector
+#print axioms PlanarCycleGramRLCT.measurableSet_sectionPolytope
+#print axioms PlanarCycleGramRLCT.measurable_angInt
+#print axioms PlanarCycleGramRLCT.measurable_angPot
+#print axioms PlanarCycleGramRLCT.measurable_closingTrig
+#print axioms PlanarCycleGramRLCT.measurable_sincFun
+#print axioms PlanarCycleGramRLCT.measurePreserving_arrowProdEquivProdArrow_pi
+#print axioms PlanarCycleGramRLCT.measure_pi_fin_zero_eq
+#print axioms PlanarCycleGramRLCT.min_one_rpow_neg_two_le_neg_half
+#print axioms PlanarCycleGramRLCT.oddConst_pos
+#print axioms PlanarCycleGramRLCT.oddG_abs_le_exp_neg_abs
+#print axioms PlanarCycleGramRLCT.oddG_nonneg
+#print axioms PlanarCycleGramRLCT.oddG_update_zero_sub_le
+#print axioms PlanarCycleGramRLCT.omitIdx_ne
+#print axioms PlanarCycleGramRLCT.omitIdx_pathToOmitEquiv
+#print axioms PlanarCycleGramRLCT.omitIdx_unomitIdx
+#print axioms PlanarCycleGramRLCT.one_add_pow_le_exp_half
+#print axioms PlanarCycleGramRLCT.pi_angleMeasure_eq
+#print axioms PlanarCycleGramRLCT.pi_logRadialMeasure_eq
+#print axioms PlanarCycleGramRLCT.posOrthant_ae_eq_nonnegOrthant
+#print axioms PlanarCycleGramRLCT.prod_withDensity_eq
+#print axioms PlanarCycleGramRLCT.sectionPolytope_subset_unitCube
+#print axioms PlanarCycleGramRLCT.sectionVol_pos
+#print axioms PlanarCycleGramRLCT.sectorShearEquiv_apply
+#print axioms PlanarCycleGramRLCT.sectorShearEquiv_edgeSum_k
+#print axioms PlanarCycleGramRLCT.sectorShearEquiv_smul
+#print axioms PlanarCycleGramRLCT.self_le_mul_exp_half
+#print axioms PlanarCycleGramRLCT.sin_ge_sub_cube_div_six
+#print axioms PlanarCycleGramRLCT.sincFun_sq_ge_of_abs_le
+#print axioms PlanarCycleGramRLCT.sincFun_sq_le_one
+#print axioms PlanarCycleGramRLCT.smul_liftSection_mem_radialSector_iff
+#print axioms PlanarCycleGramRLCT.sq_div_two_le_exp
+#print axioms PlanarCycleGramRLCT.sq_le_mul_exp_half
+#print axioms PlanarCycleGramRLCT.sum_edgeSum
+#print axioms PlanarCycleGramRLCT.theorem_angular_bounds_even
+#print axioms PlanarCycleGramRLCT.theorem_angular_bounds_odd
+#print axioms PlanarCycleGramRLCT.theorem_even_cycle_expansion
+#print axioms PlanarCycleGramRLCT.theorem_exact_integral_reduction
+#print axioms PlanarCycleGramRLCT.theorem_laplace_asymptotic
+#print axioms PlanarCycleGramRLCT.theorem_mellin_gamma_identity
+#print axioms PlanarCycleGramRLCT.theorem_odd_cycle_leading_const
+#print axioms PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion
+#print axioms PlanarCycleGramRLCT.theorem_rlct_supremum
+#print axioms PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole
+#print axioms PlanarCycleGramRLCT.unitVarGaussianKL_eq
+#print axioms PlanarCycleGramRLCT.unomitIdx_omitIdx
+#print axioms PlanarCycleGramRLCT.volume_edgeSum_eq_one_zero
+#print axioms PlanarCycleGramRLCT.volume_hyperplane_eq_zero
+#print axioms PlanarCycleGramRLCT.volume_preserving_sectorShearEquiv
+#print axioms PlanarCycleGramRLCT.volume_radialSector_inter_eq_zero
+#print axioms PlanarCycleGramRLCT.volume_sectionPolytope_lt_top
+#print axioms PlanarCycleGramRLCT.volume_simplexSet_diff_open

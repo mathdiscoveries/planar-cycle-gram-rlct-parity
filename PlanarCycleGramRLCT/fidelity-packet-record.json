@@ -1,0 +1,393 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "b6ea6a573b3852fedd6b8c2d04378147eeeac3c36dc843592a693951c29071df",
+    "lake-manifest.json": "4dd7dbe10d7208125a98fdee9b5b4e2851ed2612a08bd55d4e6f5c9feb8bda57",
+    "lakefile.toml": "352df94d55dc1a25b09508c5d1bf67df61903a34bd061208f9a028724229b175",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "37b6778fc556dd9d8251c78af2308e0234facbdb7c97cedf1b6742d5a40815c3",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "PlanarCycleGramRLCT.angBox",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.angInt",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.angIntLimit",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.angPot",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.diskMeasure",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.evenConst",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.evenIntegral",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.evenIntegral",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.klDiv",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.laplaceZ",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.lemma_gaussian_kl_identity",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.liftSection",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.oddConst",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.omitIdx",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.pathH",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.rlctSup",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.rlctVal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.sectionPolytope",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.sectionVol",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.sectionVol",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.sincFun",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_even",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_angular_bounds_odd",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_even_cycle_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_exact_integral_reduction",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_laplace_asymptotic",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_mellin_gamma_identity",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+        "details": [
+          "Polynomial.natDegree",
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.unitVarGaussianKL",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.unitVarNormalPDF",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.unomitIdx",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "PlanarCycleGramRLCT.zetaFun",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "∃ (n : ℕ) (_ : 1 ≤ n) (u : Fin n → ℝ × ℝ), True",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "∃ (n : ℕ) (_ : 4 ≤ n) (_ : Even n), True",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "∃ (n : ℕ) (_ : 4 ≤ n) (_ : Even n), True",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "∃ (n : ℕ) (_ : 3 ≤ n) (t : ℝ) (_ : 0 < t), True",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "∃ (n : ℕ) (_ : 3 ≤ n), True",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "∃ (n : ℕ) (_ : 3 ≤ n) (s : ℂ) (_ : 0 < s.re) (_ : s.re < PlanarCycleGramRLCT.rlctVal n), True",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "∃ (n : ℕ) (_ : 3 ≤ n) (_ : Odd n), True",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "∃ (n : ℕ) (_ : 3 ≤ n), True",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "PlanarCycleGramRLCT.lemma_gaussian_kl_identity": "2091caae0f12b47954ebbcb228360e6521f0dc72da8cc85d38e2f056bb0250f8",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_even": "db2e8ea2d53440d3d737eeb6ba6e6cba07c3f9f49c34e9e4d6e3806c0d6327e7",
+      "PlanarCycleGramRLCT.theorem_angular_bounds_odd": "e57bcca293dcb50734aabb202d929161f9f91b23657f0c15b43427cef19c1c16",
+      "PlanarCycleGramRLCT.theorem_even_cycle_expansion": "94b50a5e23b8195fa42113a73d0ac9a3cfec18b6eb3043927ff514a072cb3084",
+      "PlanarCycleGramRLCT.theorem_exact_integral_reduction": "0f7bbf86f0cd5f4d268ada02c689d0f8c36edcb8e5f29976b70741e055c2f7a3",
+      "PlanarCycleGramRLCT.theorem_laplace_asymptotic": "cdd8fd9fb515aba7ca645b1a851338d9a031838fbc9661327d6ba537270847de",
+      "PlanarCycleGramRLCT.theorem_mellin_gamma_identity": "198b9b799693eb187ec34b52b47126bb6a92ba9b500d18d3c8f58834193ec13f",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_leading_const": "09c647aba95c5804c9bf1bc78ab33a4c6ddd49e0e173ee71d2b6f1463116fb0c",
+      "PlanarCycleGramRLCT.theorem_odd_cycle_poly_expansion": "417e86df33ffeff7ee048d24622f458f3389b6fa94ca53cfb1dffed75159bb39",
+      "PlanarCycleGramRLCT.theorem_rlct_supremum": "8c30a492b498524d035c6b4f7918318b6f0d9cf05ae7ec659d396c41ac289ada",
+      "PlanarCycleGramRLCT.theorem_zeta_meromorphic_pole": "1bb4f6e11c5b0a66b395f4103e354015a9f742e2e820d610f85751f76ecc6896"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "PlanarCycleGramRLCT"
+}
