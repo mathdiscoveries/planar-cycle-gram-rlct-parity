@@ -1,7 +1,7 @@
 {
   "target": "PlanarCycleGramRLCT",
   "spec_module": "Challenge",
-  "sources_sha256": "d42565fa79d0652ed29ec63eda1606f9296d89a0f500e9c306e638e9cc81d16e",
+  "sources_sha256": "10e2cdf1c9773ef630e71b2bc122dd64e13cbf1e3b78134d6ca844e116aa144e",
   "schema_version": 2,
   "discipline": "stat-ml",
   "verdict": "PASS",
@@ -788,5 +788,6 @@
       "disposition": "benign",
       "justification": "Restriction to K>0 gives the ordinary real log inside the complex exponential. Its norm is K^(−Re s), integrable by C10 for 0≤Re s<λ and bounded for Re s<0. Continuation uses F beyond this domain."
     }
-  ]
+  ],
+  "shipped_source_files": 11
 }

@@ -38,7 +38,7 @@ namespace PlanarCycleGramRLCT
 
 /-! ### Part 1: Unified Asymptotic Expansion and Main Theorem 1 -/
 
-/-- `rlctVal n ≥ 3/2 > 0` and `1 ≤ multVal n` for every `n ≥ 3`. -/
+/-- `0 < rlctVal n` for every `n ≥ 3` (the companion lemma `multVal_pos` below gives `1 ≤ multVal n`). -/
 lemma rlctVal_pos {n : ℕ} (hn : 3 ≤ n) : 0 < rlctVal n := by
   unfold rlctVal
   have hn_r : (3 : ℝ) ≤ (n : ℝ) := by exact_mod_cast hn

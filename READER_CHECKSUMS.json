@@ -11,6 +11,128 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "PlanarCycleGramRLCT/Section6.lean",
+      "source_sha256": "33bf9cabc949960c34e608cd2a03ee5e9838112c3dce9ae01e5c220f2521b6e4",
+      "source_lines": 1407,
+      "reader_sha256": "33bf9cabc949960c34e608cd2a03ee5e9838112c3dce9ae01e5c220f2521b6e4",
+      "reader_lines": 1407,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "bba96b2eb2e0b01d7c929dcac471385d31e6cc4e172dc44e1205a3cb8f14f3f0",
+      "dossier_code_sha256": "8af2ba5faa328e618950f6841d5a375355e0d4a87ca20f3ae6af65fa9d45be5e",
+      "dossier_doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "mod_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          460,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "mod_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          672,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "PlanarCycleGramRLCT/fidelity-packet-record.json",
       "source_sha256": "5861bad506a586bd8f82d8558d7f517f13da5da9689732af9e41c6fc6d6a7380",
       "source_lines": 398,
@@ -22,15 +144,15 @@
       "path": "PlanarCycleGramRLCT/fidelity.json",
       "source_sha256": "6c4814f669283c4899f7eb7fc8782cf6cccd65802d16444f98ce90b8f01f8b08",
       "source_lines": 918,
-      "reader_sha256": "328a335ec6f13f3e2ddabfd2aeecd32552ef9d1fa71bd4025ea7cf5d4401e6d2",
-      "reader_lines": 792,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "7e62aec87bf69d0722ef97eea11e875f3339a5621e9b128e5135035fd6ec855f",
+      "reader_lines": 793,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "PlanarCycleGramRLCT/receipt.json",
-      "source_sha256": "6583378ce43cf7a516dbcb134114b8b0570f1806bbd9759f8475ee5eed0dafc7",
-      "source_lines": 4828,
-      "reader_sha256": "13512710b2fbf7b02180ff1b4e41c1d411eebcb69a4569a32b59c36dd493656a",
+      "source_sha256": "14314a32a7b37eee1369a5ca2067e5e45127d6647e67bf783e2a4dd33355b603",
+      "source_lines": 4838,
+      "reader_sha256": "a15712cc38c0fb3c8fb878f240df4ca9a15c96f5549066551916d74c88f6c163",
       "reader_lines": 4558,
       "summary": "standalone reader metadata export"
     },
@@ -46,7 +168,7 @@
       "path": "formalization.yaml",
       "source_sha256": "f2a5885141fe0e5073cf0293f176e3152b4e0b0921706d3f878fed53bbb81897",
       "source_lines": 182,
-      "reader_sha256": "811d88abfafebae35bb8042da390b3560e68ed5b563c6faa5327cb6e0f8bc5ce",
+      "reader_sha256": "4e8d0fcd9dd26fe8795c5bb94cd4b41637392fb53541bf7bd274a3b7a84376a0",
       "reader_lines": 177,
       "summary": "standalone reader metadata export"
     },

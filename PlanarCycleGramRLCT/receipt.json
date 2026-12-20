@@ -780,7 +780,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "PlanarCycleGramRLCT/Sanity.lean",
   "source_files": 11,
-  "sources_sha256": "d42565fa79d0652ed29ec63eda1606f9296d89a0f500e9c306e638e9cc81d16e",
+  "sources_sha256": "10e2cdf1c9773ef630e71b2bc122dd64e13cbf1e3b78134d6ca844e116aa144e",
   "per_file_sha256": {
     "PlanarCycleGramRLCT.lean": "ee702224ab6ea8ffe25d47b457fb5eb76ebf886f01832b9cdbc518d8e7c36553",
     "PlanarCycleGramRLCT/Defs.lean": "1787d89efcc569b7534aa4d3eb319592993ad023dc22e48d0cf95c8799f39269",
@@ -791,7 +791,7 @@
     "PlanarCycleGramRLCT/Section3.lean": "bd66914f8151410eab8e4c61e5433584b429ce8951e78b77c2047607ca75b920",
     "PlanarCycleGramRLCT/Section4.lean": "b3030bb0bf397d0d5b3d18c99a39ed3d29d5718ef441f6218dfac71e9f561a5a",
     "PlanarCycleGramRLCT/Section5.lean": "9abd6f522f378cbdca87d22953dee59f3cff90cdcc1e48d99f00cfbda2cc4e64",
-    "PlanarCycleGramRLCT/Section6.lean": "bba96b2eb2e0b01d7c929dcac471385d31e6cc4e172dc44e1205a3cb8f14f3f0",
+    "PlanarCycleGramRLCT/Section6.lean": "33bf9cabc949960c34e608cd2a03ee5e9838112c3dce9ae01e5c220f2521b6e4",
     "PlanarCycleGramRLCT/Verify.lean": "37af6c4e762928ae90ea852c750cfb8579c0fab32af1a9b16170ffd8e29c3f5c"
   },
   "inputs_sha256": {
@@ -804,7 +804,7 @@
     "PlanarCycleGramRLCT/Section3.lean": "bd66914f8151410eab8e4c61e5433584b429ce8951e78b77c2047607ca75b920",
     "PlanarCycleGramRLCT/Section4.lean": "b3030bb0bf397d0d5b3d18c99a39ed3d29d5718ef441f6218dfac71e9f561a5a",
     "PlanarCycleGramRLCT/Section5.lean": "9abd6f522f378cbdca87d22953dee59f3cff90cdcc1e48d99f00cfbda2cc4e64",
-    "PlanarCycleGramRLCT/Section6.lean": "bba96b2eb2e0b01d7c929dcac471385d31e6cc4e172dc44e1205a3cb8f14f3f0",
+    "PlanarCycleGramRLCT/Section6.lean": "33bf9cabc949960c34e608cd2a03ee5e9838112c3dce9ae01e5c220f2521b6e4",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "4dd7dbe10d7208125a98fdee9b5b4e2851ed2612a08bd55d4e6f5c9feb8bda57"
   },
