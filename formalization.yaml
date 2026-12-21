@@ -117,7 +117,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/2511.15419"
     relationship: background
-    note: "arXiv:2511.15419v2 (2026). Abstract, Section 1, Theorem 1.1, Theorem 3.2, Section 4.1, Lemma 4.3, Section 4.3, and Theorem 4.8 read directly from arXiv PDF (Lemma 4.3 computes RLCT of I_{p,k,0} for p >= k+2 excluding p=3, k=2; Theorems 1.1 and 4.8 assert l_{kr} and m_{kr}=1 for arbitrary p >= k >= r >= 0, which via Theorem 3.2 gives (3/2, 1) at p=3, k=2, r=0 in apparent disagreement with our proved m_3 = 3); remaining sections unread, not invoked as an external axiom."
+    note: "arXiv:2511.15419v3 (2026; v1 2025). Abstract, Sections 1, 2.1, 4.1, 4.3, Theorems 1.1, 3.2, 4.14, and Lemmas 4.1 and 4.3 read directly from arXiv v3 PDF/text extract, with historical v1 and v2 checked (Section 2.1 uses zeta exponent -z/2, doubling the threshold relative to K^{-s} with the same multiplicity, and Theorem 3.2 gives (2 l_{k0}, m_{k0}) = RLCT_0(I_{p,k,0}; 1) + (p, 0); in v3, Lemma 4.1 restricts to p >= 3, Lemma 4.3 computes RLCT_0(I_{p,k,0}; 1) = (pk/2, 1) for p >= k+2, and Theorems 1.1 and 4.14 prove l_{kr} = (p(k+2) + r(p-k+1))/4 and m_{kr} = 1 at a fixed generic covariance matrix Sigma_0 in the r-factor model for 0 <= r <= k < p with binom(p-k+1, 2) >= p, which fails at (p, k) = (3, 2) since binom(3-2+1, 2) = binom(2, 2) = 1 < 3, so v3 excludes the triangle without contradicting our proved m_3 = 3; triangle-multiplicity discrepancies occurred only in historical v1 Lemma 4.4 / Theorem 4.6 [m = 2, giving (3/2, 2)] and v2 Theorems 1.1 and 4.8 [m = 1, giving (3/2, 1)]); remaining sections unread, not invoked as an external axiom."
 
 related_formalizations: []
 
