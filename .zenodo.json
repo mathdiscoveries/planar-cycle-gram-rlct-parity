@@ -21,6 +21,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25508229",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity",
       "relation": "isSupplementTo",
       "resource_type": "other"

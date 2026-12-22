@@ -18,12 +18,12 @@ sources:
   - title: "Cycle Parity and Pole Multiplicity in Planar Gram Regression"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity"
+    id: "https://doi.org/10.5281/zenodo.25508229"
     type: paper
-    location: "https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity"
+    location: "https://doi.org/10.5281/zenodo.25508229"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding covering the Laplace asymptotics, the integrability threshold of K^{-a}, and the pole of exact order m_n of the continued zeta function (Theorems 2-4 in the preprint; historical Main Theorems 1-3 in the original proof notes), with supporting results Lemma 5 and Propositions 6-12 (11 of 11 compared claims, zero external Lean barriers). Intermediate library lemmas corresponding to displays (5) and (7)-(9) of the historical proof notes are not separate comparator claims; the Section 7 shell-geometry analysis and finite checks for 3 <= n <= 8 are excluded. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding covering the Laplace asymptotics, the integrability threshold of K^{-a}, and the pole of exact order m_n of the continued zeta function (Theorems 2-4 in the preprint; historical Main Theorems 1-3 in the original proof notes), with supporting results Lemma 5 and Propositions 6-12 (11 of 11 compared claims, zero external Lean barriers). Intermediate library lemmas corresponding to displays (5) and (7)-(9) of the historical proof notes are not separate comparator claims; the Section 7 shell-geometry analysis and finite checks for 3 <= n <= 8 are excluded. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity."
   - title: "Sharp FRS and singularity thresholds for off-diagonal Gram maps"
     authors:
       - "Ying Xie"
