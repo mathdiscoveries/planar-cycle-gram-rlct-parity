@@ -1,0 +1,427 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "I_4 closed form matches quadrature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "V_5 = 5/48 matches quadrature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell checks cover n = 3..8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ive(0, 1.0) precision check",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "transfer operator normalization at t = 0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n=3 polynomial fit matches exact C_3 within 0.2%",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n=4 sampled grid ratios increase toward 1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n=5 polynomial fit matches exact C_5 within 0.2%",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "c3_exact": {
+      "auxiliary": false,
+      "key": "c3_exact",
+      "note": "Exact leading constant C_3 = 9 sqrt(6) / (2 sqrt(pi))",
+      "ratio": null,
+      "raw": "6.2188946904840385",
+      "tex": "6.2189",
+      "word": null
+    },
+    "c3_fit": {
+      "auxiliary": false,
+      "key": "c3_fit",
+      "note": "Fitted degree-2 log(t) leading coefficient for n = 3 over t in [10^3, 10^5.5]",
+      "ratio": null,
+      "raw": "6.225178599832455",
+      "tex": "6.2252",
+      "word": null
+    },
+    "c3_fit_ratio": {
+      "auxiliary": false,
+      "key": "c3_fit_ratio",
+      "note": "Ratio of fitted to exact leading coefficient for n = 3",
+      "ratio": null,
+      "raw": "1.001010454375121",
+      "tex": "1.0010",
+      "word": null
+    },
+    "c4_exact": {
+      "auxiliary": false,
+      "key": "c4_exact",
+      "note": "Exact leading constant C_4 = 1024 sqrt(2) pi^{-3/2} asinh(1)^2",
+      "ratio": null,
+      "raw": "202.02736911824024",
+      "tex": "202.0274",
+      "word": null
+    },
+    "c5_exact": {
+      "auxiliary": false,
+      "key": "c5_exact",
+      "note": "Exact leading constant C_5 = 625 sqrt(10) / (12 pi^{3/2})",
+      "ratio": null,
+      "raw": "29.578351268247125",
+      "tex": "29.5784",
+      "word": null
+    },
+    "c5_fit": {
+      "auxiliary": false,
+      "key": "c5_fit",
+      "note": "Fitted degree-4 log(t) leading coefficient for n = 5 over t in [10^3, 10^5.5]",
+      "ratio": null,
+      "raw": "29.562687983035048",
+      "tex": "29.5627",
+      "word": null
+    },
+    "c5_fit_ratio": {
+      "auxiliary": false,
+      "key": "c5_fit_ratio",
+      "note": "Ratio of fitted to exact leading coefficient for n = 5",
+      "ratio": null,
+      "raw": "0.9994704476571385",
+      "tex": "0.9995",
+      "word": null
+    },
+    "i4_val": {
+      "auxiliary": false,
+      "key": "i4_val",
+      "note": "Exact even-cycle radial integral I_4 = 4 asinh(1)^2",
+      "ratio": null,
+      "raw": "3.107277599582784",
+      "tex": "3.1073",
+      "word": null
+    },
+    "ratio_n3_e2": {
+      "auxiliary": true,
+      "key": "ratio_n3_e2",
+      "note": "Auxiliary curve point Z_3(10^2) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.8518556096557426",
+      "tex": "0.8519",
+      "word": null
+    },
+    "ratio_n3_e25": {
+      "auxiliary": true,
+      "key": "ratio_n3_e25",
+      "note": "Auxiliary curve point Z_3(10^2.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.9133627129689958",
+      "tex": "0.9134",
+      "word": null
+    },
+    "ratio_n3_e3": {
+      "auxiliary": false,
+      "key": "ratio_n3_e3",
+      "note": "Z_3(10^3) / (C_3 t^{-lambda_3} (log t)^{m_3-1})",
+      "ratio": null,
+      "raw": "0.947304646739297",
+      "tex": "0.9473",
+      "word": null
+    },
+    "ratio_n3_e35": {
+      "auxiliary": true,
+      "key": "ratio_n3_e35",
+      "note": "Auxiliary curve point Z_3(10^3.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.9671843579288506",
+      "tex": "0.9672",
+      "word": null
+    },
+    "ratio_n3_e4": {
+      "auxiliary": false,
+      "key": "ratio_n3_e4",
+      "note": "Z_3(10^4) / (C_3 t^{-lambda_3} (log t)^{m_3-1})",
+      "ratio": null,
+      "raw": "0.9794915235903251",
+      "tex": "0.9795",
+      "word": null
+    },
+    "ratio_n3_e45": {
+      "auxiliary": true,
+      "key": "ratio_n3_e45",
+      "note": "Auxiliary curve point Z_3(10^4.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.9874677793654817",
+      "tex": "0.9875",
+      "word": null
+    },
+    "ratio_n3_e5": {
+      "auxiliary": false,
+      "key": "ratio_n3_e5",
+      "note": "Z_3(10^5) / (C_3 t^{-lambda_3} (log t)^{m_3-1})",
+      "ratio": null,
+      "raw": "0.9928295775760503",
+      "tex": "0.9928",
+      "word": null
+    },
+    "ratio_n3_e55": {
+      "auxiliary": false,
+      "key": "ratio_n3_e55",
+      "note": "Z_3(10^5.5) / (C_3 t^{-lambda_3} (log t)^{m_3-1})",
+      "ratio": null,
+      "raw": "0.9965390593084157",
+      "tex": "0.9965",
+      "word": null
+    },
+    "ratio_n4_e2": {
+      "auxiliary": true,
+      "key": "ratio_n4_e2",
+      "note": "Auxiliary curve point Z_4(10^2) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.43473141023324163",
+      "tex": "0.4347",
+      "word": null
+    },
+    "ratio_n4_e25": {
+      "auxiliary": true,
+      "key": "ratio_n4_e25",
+      "note": "Auxiliary curve point Z_4(10^2.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.6016715077744008",
+      "tex": "0.6017",
+      "word": null
+    },
+    "ratio_n4_e3": {
+      "auxiliary": false,
+      "key": "ratio_n4_e3",
+      "note": "Z_4(10^3) / (C_4 t^{-lambda_4} (log t)^{m_4-1})",
+      "ratio": null,
+      "raw": "0.7303760327672487",
+      "tex": "0.7304",
+      "word": null
+    },
+    "ratio_n4_e35": {
+      "auxiliary": true,
+      "key": "ratio_n4_e35",
+      "note": "Auxiliary curve point Z_4(10^3.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.8225970467228312",
+      "tex": "0.8226",
+      "word": null
+    },
+    "ratio_n4_e4": {
+      "auxiliary": false,
+      "key": "ratio_n4_e4",
+      "note": "Z_4(10^4) / (C_4 t^{-lambda_4} (log t)^{m_4-1})",
+      "ratio": null,
+      "raw": "0.885701112205319",
+      "tex": "0.8857",
+      "word": null
+    },
+    "ratio_n4_e45": {
+      "auxiliary": true,
+      "key": "ratio_n4_e45",
+      "note": "Auxiliary curve point Z_4(10^4.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.9275372687462399",
+      "tex": "0.9275",
+      "word": null
+    },
+    "ratio_n4_e5": {
+      "auxiliary": false,
+      "key": "ratio_n4_e5",
+      "note": "Z_4(10^5) / (C_4 t^{-lambda_4} (log t)^{m_4-1})",
+      "ratio": null,
+      "raw": "0.9546429521397292",
+      "tex": "0.9546",
+      "word": null
+    },
+    "ratio_n4_e55": {
+      "auxiliary": false,
+      "key": "ratio_n4_e55",
+      "note": "Z_4(10^5.5) / (C_4 t^{-lambda_4} (log t)^{m_4-1})",
+      "ratio": null,
+      "raw": "0.9719011925228149",
+      "tex": "0.9719",
+      "word": null
+    },
+    "ratio_n5_e2": {
+      "auxiliary": true,
+      "key": "ratio_n5_e2",
+      "note": "Auxiliary curve point Z_5(10^2) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.4778351692449757",
+      "tex": "0.4778",
+      "word": null
+    },
+    "ratio_n5_e25": {
+      "auxiliary": true,
+      "key": "ratio_n5_e25",
+      "note": "Auxiliary curve point Z_5(10^2.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.5866134721005258",
+      "tex": "0.5866",
+      "word": null
+    },
+    "ratio_n5_e3": {
+      "auxiliary": false,
+      "key": "ratio_n5_e3",
+      "note": "Z_5(10^3) / (C_5 t^{-lambda_5} (log t)^{m_5-1})",
+      "ratio": null,
+      "raw": "0.6658445423770568",
+      "tex": "0.6658",
+      "word": null
+    },
+    "ratio_n5_e35": {
+      "auxiliary": true,
+      "key": "ratio_n5_e35",
+      "note": "Auxiliary curve point Z_5(10^3.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.7233834576838447",
+      "tex": "0.7234",
+      "word": null
+    },
+    "ratio_n5_e4": {
+      "auxiliary": false,
+      "key": "ratio_n5_e4",
+      "note": "Z_5(10^4) / (C_5 t^{-lambda_5} (log t)^{m_5-1})",
+      "ratio": null,
+      "raw": "0.7659809669393535",
+      "tex": "0.7660",
+      "word": null
+    },
+    "ratio_n5_e45": {
+      "auxiliary": true,
+      "key": "ratio_n5_e45",
+      "note": "Auxiliary curve point Z_5(10^4.5) ratio for hero plot",
+      "ratio": null,
+      "raw": "0.7983112777037465",
+      "tex": "0.7983",
+      "word": null
+    },
+    "ratio_n5_e5": {
+      "auxiliary": false,
+      "key": "ratio_n5_e5",
+      "note": "Z_5(10^5) / (C_5 t^{-lambda_5} (log t)^{m_5-1})",
+      "ratio": null,
+      "raw": "0.8234544880937524",
+      "tex": "0.8235",
+      "word": null
+    },
+    "ratio_n5_e55": {
+      "auxiliary": false,
+      "key": "ratio_n5_e55",
+      "note": "Z_5(10^5.5) / (C_5 t^{-lambda_5} (log t)^{m_5-1})",
+      "ratio": null,
+      "raw": "0.8434430077098812",
+      "tex": "0.8434",
+      "word": null
+    },
+    "shell_min_3": {
+      "auxiliary": false,
+      "key": "shell_min_3",
+      "note": "Grid minimizer count in {0, 1/2, 1}^n for n = 3",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "shell_min_4": {
+      "auxiliary": false,
+      "key": "shell_min_4",
+      "note": "Grid minimizer count in {0, 1/2, 1}^n for n = 4",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "shell_min_5": {
+      "auxiliary": false,
+      "key": "shell_min_5",
+      "note": "Grid minimizer count in {0, 1/2, 1}^n for n = 5",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "shell_min_6": {
+      "auxiliary": false,
+      "key": "shell_min_6",
+      "note": "Grid minimizer count in {0, 1/2, 1}^n for n = 6",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "shell_min_7": {
+      "auxiliary": false,
+      "key": "shell_min_7",
+      "note": "Grid minimizer count in {0, 1/2, 1}^n for n = 7",
+      "ratio": null,
+      "raw": "260",
+      "tex": "260",
+      "word": "two hundred sixty"
+    },
+    "shell_min_8": {
+      "auxiliary": false,
+      "key": "shell_min_8",
+      "note": "Grid minimizer count in {0, 1/2, 1}^n for n = 8",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "v3_den": {
+      "auxiliary": false,
+      "key": "v3_den",
+      "note": "Denominator of exact section volume V_k = 1/4 for n = 3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "v3_num": {
+      "auxiliary": false,
+      "key": "v3_num",
+      "note": "Numerator of exact section volume V_k = 1/4 for n = 3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "v5_den": {
+      "auxiliary": false,
+      "key": "v5_den",
+      "note": "Denominator of exact section volume V_k = 5/48 for n = 5",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "v5_num": {
+      "auxiliary": false,
+      "key": "v5_num",
+      "note": "Numerator of exact section volume V_k = 5/48 for n = 5",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    }
+  }
+}
