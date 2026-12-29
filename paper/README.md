@@ -4,10 +4,10 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact and numerical illustrations for planar-cycle-gram-rlct-parity. | Sections 7, 9 | 340 s |
-| `paper/figures/make_hero_parity.py` | Generate hero_parity.png (parity dichotomy of (lambda_n, m_n) + Z_n(t) ratios). | not named in the text | 149 s |
-| `paper/figures/make_mechanism_geometry.py` | Generate mechanism_geometry.png (closing phase f(a) and odd section polytope P_1). | not named in the text | 20 s |
-| `paper/figures/make_proof_architecture.py` | Generate proof_architecture.png (proof flow and all 11 Lean compared theorems). | not named in the text | 24 s |
+| `paper/compute.py` | Hermetic exact and numerical illustrations for planar-cycle-gram-rlct-parity. | Sections 7, 9 | 11 s |
+| `paper/figures/make_hero_parity.py` | Generate hero_parity.png (parity dichotomy of (lambda_n, m_n) + Z_n(t) ratios). | not named in the text | 6 s |
+| `paper/figures/make_mechanism_geometry.py` | Generate mechanism_geometry.png (closing phase f(a) and odd section polytope P_1). | not named in the text | 1 s |
+| `paper/figures/make_proof_architecture.py` | Generate proof_architecture.png (proof flow and all 11 Lean compared theorems). | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -19,6 +19,12 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
 The timed runs used Python 3.11.15.
 The Python import scan found matplotlib.
+
+## Files that the paper promises
+
+Files named in the paper or its accompanying notes:
+
+- `evidence/litsearch.md`: a copy; the names of our working sessions and of a search program are taken out; the record files that it names are not here. SHA-256 of the original: `23a9de31dcc3f1bb5a05fe063334abf7a7401ea4c188b62708254e0d732622c6`; of this copy: `3afb1a84579ffe8e085731614c2a87454ceda27ea7cd33e4cf309bbaf4857491`.
 
 These files belong to the edition 2026-12-21-v3 of the paper.
 
