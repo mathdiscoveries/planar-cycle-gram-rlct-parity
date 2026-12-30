@@ -10,13 +10,10 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/figures/make_proof_architecture.py` | Generate proof_architecture.png (proof flow and all 11 Lean compared theorems). | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 
-## What rests on a program
-
-The paper's list of its claims ties no statement to a program.
-
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+Start Python programs with `python3` from the directory containing the program.
+The timed programs ran in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
 The timed runs used Python 3.11.2.
 The Python import scan found matplotlib.
 
@@ -26,7 +23,7 @@ Files named in the paper or its accompanying notes:
 
 - `evidence/litsearch.md`: a copy; the names of our working sessions and of a search program are taken out; the record files that it names are not here. SHA-256 of the original: `23a9de31dcc3f1bb5a05fe063334abf7a7401ea4c188b62708254e0d732622c6`; of this copy: `3afb1a84579ffe8e085731614c2a87454ceda27ea7cd33e4cf309bbaf4857491`.
 
-These files belong to the edition 2026-12-29-v4 of the paper.
+These files belong to the edition 2026-12-30-v5 of the paper.
 
 ## Checksums
 
