@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Cycle Parity and Pole Multiplicity in Planar Gram Regression"
+title: "Parity in planar cycle Gram regression"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

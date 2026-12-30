@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Cycle Parity and Pole Multiplicity in Planar Gram Regression"
+  name: "Parity in planar cycle Gram regression"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization of a cycle-parity dichotomy for planar Gram regression: for n >= 3, u is uniform on the n-fold closed unit disk, K(u) = (1/(2n)) sum_i (u_i . u_{i+1})^2 cyclically, and (lambda_n, m_n) is ((n-1)/2, 1) for even n and (n/2, n) for odd n. Main theorems prove, for every n >= 3: Z_n(t) / (t^{-lambda_n} (log t)^{m_n - 1}) -> C > 0 as t -> infinity for Z_n(t) = E[exp(-t K)]; for every real a >= 0, the integral of K^{-a} is finite if and only if a < lambda_n; and the zeta function of K continues to Re s < lambda_n + rho for some rho > 0 with a pole of exact order m_n at lambda_n. All 11 of 11 compared theorems (3 main, 8 supporting) are proved unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). No resolution-of-singularities RLCT definition is formalized. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/planar-cycle-gram-rlct-parity"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["62F15", "41A60", "30B40", "14B05"]
 
 sources:
-  - title: "Cycle Parity and Pole Multiplicity in Planar Gram Regression"
+  - title: "Parity in planar cycle Gram regression"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25508229"
@@ -139,7 +139,7 @@ automation:
         hardware: "cloud build VM"
       prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on the mathematical content of the 11 compared claims. The pair (lambda_n, m_n) is defined by its explicit parity formula (rlctVal, multVal); the theorems prove that lambda_n equals the integrability supremum rlctSup and is the location of a pole of exact order m_n of a continuation of zetaFun, and no resolution-of-singularities definition is formalized. The regression model is not formalized as a joint law: K is defined by its formula and the Gaussian KL identity shows it equals the edge-averaged unit-variance Gaussian KL divergence. Bochner integrals (laplaceZ, zetaFun, angInt, angIntLimit, evenIntegral, the sector integrals in Eq. (1) and the Mellin integral) take the value 0 on non-integrable functions, and the equalities involving them do not separately assert integrability; Main Theorem 2 uses the extended nonnegative integral. Main Theorem 3 continues zetaFun only to Re s < lambda_n + rho and states no Laurent coefficients or uniqueness. Eq. (5) and (7)-(9) are library lemmas only; the Section 7 shell-geometry analysis and the finite checks for 3 <= n <= 8 are excluded. All 11 of 11 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."

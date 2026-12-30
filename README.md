@@ -1,4 +1,4 @@
-# Cycle Parity and Pole Multiplicity in Planar Gram Regression
+# Parity in planar cycle Gram regression
 
 Standalone Lean 4.35.0 + Mathlib formalization (`PlanarCycleGramRLCT`) of the parity dichotomy for the planar cycle Gram model. For a fixed integer `n ≥ 3`, `μ_n` is the product of `n` copies of the normalized uniform measure `π⁻¹ · Lebesgue` on the closed unit disk `D = {(x, y) : x² + y² ≤ 1}`, `K(u) = (1 / (2n)) ∑_{i} (u_i · u_{i+1})²` with cyclic indexing `u_{n+1} = u_1`, `Z_n(t) = ∫ exp(-t K(u)) dμ_n(u)`, and the pair `(λ_n, m_n)` is defined in `Challenge.lean` by the explicit formula `((n - 1)/2, 1)` for even `n` and `(n/2, n)` for odd `n` (`rlctVal`, `multVal`). The three main theorems connect this pair to the Laplace integral, to the integrability threshold of `K^{-a}`, and to the pole of the zeta function of `K`:
 
